@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Talkie — Cloner ma voix avec ElevenLabs</title>
+<style>
+html { color-scheme: light dark; background: var(--bg); }
+:root {
+  --bg: #f5f6fa;
+  --text: #1a1d2e;
+  --text-secondary: #6b7194;
+  --heading: #4f5fd4;
+  --link: #4a5ad4;
+  --link-hover: #3d4bb8;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1c1c1e;
+    --text: #f2f2f7;
+    --text-secondary: #aeaeb8;
+    --heading: #a8b4ff;
+    --link: #b4c0ff;
+    --link-hover: #d0d8ff;
+  }
+}
+:root.talkie-light {
+  --bg: #f5f6fa;
+  --text: #1a1d2e;
+  --text-secondary: #6b7194;
+  --heading: #4f5fd4;
+  --link: #4a5ad4;
+  --link-hover: #3d4bb8;
+}
+:root.talkie-dark {
+  --bg: #1c1c1e;
+  --text: #f2f2f7;
+  --text-secondary: #aeaeb8;
+  --heading: #a8b4ff;
+  --link: #b4c0ff;
+  --link-hover: #d0d8ff;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+}
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 24px 20px 40px;
+  min-height: 100%;
+  min-height: 100dvh;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  -webkit-text-size-adjust: 100%;
+}
+h1 { font-size: 24px; font-weight: 700; margin: 0 0 4px; color: var(--text); letter-spacing: -0.02em; }
+h2 { font-size: 18px; font-weight: 600; margin: 28px 0 10px; color: var(--heading); }
+h3 { font-size: 16px; font-weight: 600; margin: 22px 0 8px; color: var(--text); }
+.date { color: var(--text-secondary); font-size: 14px; margin-bottom: 24px; }
+p { margin: 0 0 12px; }
+a { color: var(--link); text-decoration: underline; text-underline-offset: 2px; }
+a:hover { color: var(--link-hover); }
+ol, ul { padding-left: 22px; margin: 0 0 12px; }
+li { margin-bottom: 8px; }
+strong { color: var(--text); font-weight: 600; }
+code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.92em; }
+.note { color: var(--text-secondary); font-size: 15px; }
+.back { margin-bottom: 16px; font-size: 15px; }
+</style>
+<script>
+(function(){
+  function sync(){
+    var dark = false;
+    try { dark = window.matchMedia("(prefers-color-scheme: dark)").matches; } catch (e) {}
+    document.documentElement.classList.remove("talkie-light","talkie-dark");
+    document.documentElement.classList.add(dark ? "talkie-dark" : "talkie-light");
+  }
+  sync();
+  try {
+    window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", sync);
+  } catch (e) {}
+})();
+</script>
+</head>
+<body>
+<p class="back"><a href="support.html">← Support Talkie</a></p>
+<h1>Cloner ma voix avec ElevenLabs</h1>
+<div class="date">Guide Talkie 5.0, décembre 2026</div>
+
+<p>Talkie peut parler avec votre propre voix grâce à ElevenLabs, un service extérieur à Talkie et payant. C'est optionnel : sans ElevenLabs, Talkie parle avec une voix d'iOS ou avec votre Voix personnelle Apple, sans rien envoyer.</p>
+<p>Comptez une vingtaine de minutes. Les étapes 1 à 3 se font sur le site d'ElevenLabs, plus confortable sur un ordinateur ou une tablette.</p>
+<p class="note">Si votre voix change avec la maladie, enregistrez vos échantillons tôt, tant qu'elle vous ressemble. Vous pourrez activer la voix clonée plus tard.</p>
+
+<h2>1. Créer un compte ElevenLabs</h2>
+<p>Allez sur <a href="https://elevenlabs.io" target="_blank" rel="noopener">elevenlabs.io</a> et créez un compte avec votre adresse e-mail.</p>
+
+<h2>2. Choisir une offre qui permet le clonage</h2>
+<p>Le clonage instantané (« Instant Voice Cloning ») demande l'offre Starter ou une offre supérieure. En décembre 2026, Starter coûte 6 $ par mois (1 $ le premier mois). Les tarifs changent : vérifiez-les sur <a href="https://elevenlabs.io/pricing" target="_blank" rel="noopener">elevenlabs.io/pricing</a>.</p>
+<p>Si vous vivez avec la SLA ou une perte de la parole, ElevenLabs propose aussi un accès gratuit à son offre Pro par son <a href="https://elevenlabs.io/impact-program" target="_blank" rel="noopener">Impact Program</a>. La demande se fait sur leur site, avec un compte gratuit.</p>
+
+<h2>3. Créer une clé API</h2>
+<ol>
+  <li>Dans ElevenLabs, ouvrez <strong>Developers</strong> dans le menu de gauche, puis l'onglet <strong>API Keys</strong>.</li>
+  <li>Créez une nouvelle clé et nommez-la « Talkie ».</li>
+  <li>Une nouvelle clé est restreinte par défaut. Autorisez au moins <strong>Text to Speech</strong> et <strong>Voices</strong>. Pour créer la voix depuis Talkie, Voices doit aussi avoir l'accès en écriture.</li>
+  <li>Copiez la clé tout de suite : ElevenLabs ne l'affiche en entier qu'une seule fois. Elle commence par <code>sk_</code>.</li>
+</ol>
+<p class="note">Cette clé donne accès à votre compte et à votre crédit. Ne la partagez pas et ne l'envoyez pas par e-mail. Si elle fuit, supprimez-la dans ElevenLabs et créez-en une autre.</p>
+
+<h2>4. Coller la clé dans Talkie</h2>
+<ol>
+  <li>Dans Talkie, ouvrez <strong>Réglages ▸ Voix</strong> et activez <strong>Voix clonée (ElevenLabs)</strong>.</li>
+  <li>Lisez l'écran de consentement : il explique ce qui part chez ElevenLabs. Acceptez si vous êtes d'accord.</li>
+  <li>Collez la clé dans le champ <strong>Clé API ElevenLabs</strong>, puis touchez <strong>OK</strong>. Elle est gardée dans le trousseau de l'iPhone.</li>
+</ol>
+
+<h2>5. Créer la voix</h2>
+<h3>Avec Talkie (le plus simple)</h3>
+<ol>
+  <li>Ouvrez <strong>Réglages ▸ Voix ▸ Clonage vocal</strong>.</li>
+  <li>Touchez <strong>Enregistrer un échantillon</strong> et lisez un texte à voix haute, au calme. Une à deux minutes au total suffisent, en plusieurs échantillons si vous préférez.</li>
+  <li>Donnez un nom à la voix et confirmez que c'est votre voix, ou que la personne a donné son accord.</li>
+  <li>Touchez <strong>Cloner la voix</strong>. Les échantillons sont envoyés à ElevenLabs, puis effacés de l'iPhone une fois la voix créée.</li>
+</ol>
+<h3>Avec une voix déjà créée sur ElevenLabs</h3>
+<p>Si vous avez déjà une voix sur ElevenLabs, par exemple créée à partir d'anciens enregistrements ou de vidéos, copiez son identifiant (Voice ID) depuis votre liste de voix sur le site. Collez-le dans le champ <strong>Voice ID</strong> de Réglages ▸ Voix. Dans ce cas, la clé n'a besoin que de l'accès en lecture à Voices.</p>
+
+<h2>Ce que ça coûte</h2>
+<p>Chaque phrase dite avec la voix clonée consomme du crédit ElevenLabs, en fonction du nombre de caractères. En décembre 2026, l'offre Starter couvre environ 75 000 caractères par mois avec le modèle utilisé par Talkie, soit à peu près 75 minutes de parole. Talkie garde sur l'iPhone le son des phrases déjà dites (phrases rapides, textes) pour ne pas les payer deux fois.</p>
+<p>Quand le crédit du mois est épuisé, Talkie continue de parler avec la voix d'iOS. Vous suivez votre consommation sur le site d'ElevenLabs.</p>
+
+<h2>En cas de problème</h2>
+<h3>« Voix clonée indisponible »</h3>
+<p>Talkie n'a pas pu obtenir le son auprès d'ElevenLabs et a dit la phrase avec la voix d'iOS. Les causes les plus courantes :</p>
+<ul>
+  <li>la clé est fausse, incomplète ou a été supprimée ;</li>
+  <li>la clé n'a pas la permission <strong>Text to Speech</strong> ou <strong>Voices</strong> ;</li>
+  <li>le crédit du mois est épuisé, ou l'offre ne permet pas d'utiliser cette voix ;</li>
+  <li>l'iPhone n'a pas de réseau.</li>
+</ul>
+<h3>La clé contient un tiret ou commence par <code>sk-ant-</code></h3>
+<p>Ce n'est pas une clé ElevenLabs. Une clé ElevenLabs commence par <code>sk_</code>, avec un tiret bas. Une clé qui commence par <code>sk-ant-</code> est une clé Anthropic : elle va dans le réglage Claude.</p>
+<h3>Le clonage échoue</h3>
+<p>Vérifiez que votre offre est Starter ou supérieure, que la clé a l'accès en écriture à Voices et que vos échantillons durent au moins une minute au total.</p>
+<h3>Arrêter</h3>
+<p>Dans Talkie, coupez Voix clonée dans Réglages ▸ Voix. Chez ElevenLabs, vous pouvez supprimer la voix, supprimer la clé et résilier l'abonnement.</p>
+
+<h2>Ce qui est envoyé</h2>
+<p>Quand la voix clonée est activée, Talkie envoie à ElevenLabs le texte de chaque phrase à dire. Pour le clonage, et seulement quand vous le lancez, il envoie vos échantillons. Rien d'autre : ni l'écoute, ni les conversations, ni votre profil. Détails dans la <a href="privacy.html">politique de confidentialité</a>.</p>
+
+<h2>Besoin d'aide ?</h2>
+<p>Écrivez à <a href="mailto:samuelgracio@gmail.com">samuelgracio@gmail.com</a>.</p>
+</body>
+</html>

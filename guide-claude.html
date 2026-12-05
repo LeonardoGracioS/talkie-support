@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Talkie — Activer les suggestions Claude</title>
+<style>
+html { color-scheme: light dark; background: var(--bg); }
+:root {
+  --bg: #f5f6fa;
+  --text: #1a1d2e;
+  --text-secondary: #6b7194;
+  --heading: #4f5fd4;
+  --link: #4a5ad4;
+  --link-hover: #3d4bb8;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1c1c1e;
+    --text: #f2f2f7;
+    --text-secondary: #aeaeb8;
+    --heading: #a8b4ff;
+    --link: #b4c0ff;
+    --link-hover: #d0d8ff;
+  }
+}
+:root.talkie-light {
+  --bg: #f5f6fa;
+  --text: #1a1d2e;
+  --text-secondary: #6b7194;
+  --heading: #4f5fd4;
+  --link: #4a5ad4;
+  --link-hover: #3d4bb8;
+}
+:root.talkie-dark {
+  --bg: #1c1c1e;
+  --text: #f2f2f7;
+  --text-secondary: #aeaeb8;
+  --heading: #a8b4ff;
+  --link: #b4c0ff;
+  --link-hover: #d0d8ff;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+}
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 24px 20px 40px;
+  min-height: 100%;
+  min-height: 100dvh;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  -webkit-text-size-adjust: 100%;
+}
+h1 { font-size: 24px; font-weight: 700; margin: 0 0 4px; color: var(--text); letter-spacing: -0.02em; }
+h2 { font-size: 18px; font-weight: 600; margin: 28px 0 10px; color: var(--heading); }
+h3 { font-size: 16px; font-weight: 600; margin: 22px 0 8px; color: var(--text); }
+.date { color: var(--text-secondary); font-size: 14px; margin-bottom: 24px; }
+p { margin: 0 0 12px; }
+a { color: var(--link); text-decoration: underline; text-underline-offset: 2px; }
+a:hover { color: var(--link-hover); }
+ol, ul { padding-left: 22px; margin: 0 0 12px; }
+li { margin-bottom: 8px; }
+strong { color: var(--text); font-weight: 600; }
+code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.92em; }
+.note { color: var(--text-secondary); font-size: 15px; }
+.back { margin-bottom: 16px; font-size: 15px; }
+</style>
+<script>
+(function(){
+  function sync(){
+    var dark = false;
+    try { dark = window.matchMedia("(prefers-color-scheme: dark)").matches; } catch (e) {}
+    document.documentElement.classList.remove("talkie-light","talkie-dark");
+    document.documentElement.classList.add(dark ? "talkie-dark" : "talkie-light");
+  }
+  sync();
+  try {
+    window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", sync);
+  } catch (e) {}
+})();
+</script>
+</head>
+<body>
+<p class="back"><a href="support.html">← Support Talkie</a></p>
+<h1>Activer les suggestions Claude</h1>
+<div class="date">Guide Talkie 5.0, décembre 2026</div>
+
+<p>Par défaut, les trois réponses proposées par Talkie viennent d'Apple Intelligence, sur l'iPhone, sans rien envoyer. Vous pouvez à la place les demander à Claude, le modèle d'Anthropic, souvent plus naturel et plus proche de votre façon de parler.</p>
+<p>C'est optionnel et désactivé par défaut. Avec Claude, vos derniers échanges partent chez Anthropic : lisez <a href="#envoi">ce qui est envoyé</a> avant d'activer.</p>
+
+<h2>1. Créer un compte sur la Claude Console</h2>
+<p>Allez sur <a href="https://platform.claude.com" target="_blank" rel="noopener">platform.claude.com</a> et créez un compte. C'est l'espace pour les développeurs d'Anthropic, distinct de l'application Claude.</p>
+<p class="note">Un abonnement Claude Pro ne donne pas accès à l'API. Les offres Max, Ultra et Team incluent des crédits API mensuels à réclamer dans la Console.</p>
+
+<h2>2. Ajouter du crédit</h2>
+<p>L'API n'a pas d'offre gratuite. Ouvrez la page <a href="https://platform.claude.com/spending/billing" target="_blank" rel="noopener">Billing</a> de la Console et achetez du crédit par carte bancaire. L'achat minimum est de 5 $.</p>
+<p>Vous pouvez aussi fixer une limite de dépense mensuelle dans la page <a href="https://platform.claude.com/spending/spend-limits" target="_blank" rel="noopener">Spend limits</a>.</p>
+
+<h2>3. Créer une clé API</h2>
+<ol>
+  <li>Ouvrez la page <a href="https://platform.claude.com/keys/api-keys" target="_blank" rel="noopener">API keys</a> et cliquez sur <strong>Create key</strong>. Si la fenêtre propose d'autres façons de se connecter, choisissez <strong>Continue with an API key</strong>.</li>
+  <li>Nommez la clé « Talkie » et gardez les autres réglages proposés.</li>
+  <li>Copiez la clé tout de suite : la Console ne l'affiche en entier qu'une seule fois. Elle commence par <code>sk-ant-</code>.</li>
+</ol>
+<p class="note">Cette clé donne accès à votre crédit. Ne la partagez pas. Si elle fuit, supprimez-la dans la Console et créez-en une autre.</p>
+
+<h2>4. Coller la clé dans Talkie</h2>
+<ol>
+  <li>Dans Talkie, ouvrez <strong>Réglages ▸ Suggestions</strong> et activez <strong>Suggestions Claude</strong>.</li>
+  <li>Lisez l'écran de consentement et acceptez si vous êtes d'accord.</li>
+  <li>Collez la clé dans le champ <strong>Clé API Anthropic</strong>, puis touchez <strong>OK</strong>. Elle est gardée dans le trousseau de l'iPhone.</li>
+</ol>
+<p>Les réponses suivantes sont demandées à Claude. Si Claude ne répond pas dans les quatre secondes, Talkie prend celles de l'iPhone.</p>
+
+<h2 id="envoi">Ce qui est envoyé à Anthropic</h2>
+<p>À chaque demande de réponses :</p>
+<ul>
+  <li>la dernière phrase de votre interlocuteur ;</li>
+  <li>les 2 derniers échanges (5 en mode « Plusieurs personnes »), avec les noms et relations que vous avez donnés ;</li>
+  <li>le ton choisi ;</li>
+  <li>si « Personnaliser les suggestions » est activé : votre nom, votre profil, votre mémoire, le résumé de votre style et vos consignes.</li>
+</ul>
+<p>Pour tenir à jour la mémoire apprise et le résumé de votre style, Claude reçoit aussi de temps en temps vos échanges récents et les réponses que vous avez choisies.</p>
+<p>Jamais envoyés : le son, vos empreintes vocales, vos textes préparés, votre clé ElevenLabs. Ces données passent par votre compte Anthropic et sont traitées selon la <a href="https://www.anthropic.com/legal/privacy" target="_blank" rel="noopener">politique de confidentialité d'Anthropic</a>. Voir aussi la <a href="privacy.html">politique de confidentialité de Talkie</a>.</p>
+
+<h2>Ce que ça coûte</h2>
+<p>Talkie utilise Claude Haiku 5.5, le modèle le moins cher d'Anthropic. En décembre 2026, il coûte 0,10 $ par million de jetons envoyés et 0,50 $ par million de jetons reçus. Une demande de réponses fait quelques centaines de jetons, soit environ un centième de centime. Avec 5 $ de crédit, vous pouvez demander des dizaines de milliers de séries de réponses. Ce sont des ordres de grandeur : votre consommation réelle s'affiche dans la Console.</p>
+
+<h2>En cas de problème</h2>
+<h3>Les réponses ne changent pas, ou rien ne semble venir de Claude</h3>
+<p>Quand Claude échoue, Talkie revient sans prévenir aux réponses de l'iPhone. Vérifiez :</p>
+<ul>
+  <li>que la clé est complète et commence par <code>sk-ant-</code> ;</li>
+  <li>qu'il reste du crédit, dans la page Billing de la Console ;</li>
+  <li>que la clé n'a pas été supprimée ou n'a pas expiré ;</li>
+  <li>que l'iPhone a du réseau.</li>
+</ul>
+<h3>La clé commence par <code>sk_</code></h3>
+<p>C'est une clé ElevenLabs, pas une clé Anthropic. Elle va dans Réglages ▸ Voix.</p>
+<h3>Arrêter</h3>
+<p>Coupez Suggestions Claude dans Réglages ▸ Suggestions : Talkie revient aux réponses calculées sur l'iPhone. Vous pouvez aussi supprimer la clé dans la Console.</p>
+
+<h2>Besoin d'aide ?</h2>
+<p>Écrivez à <a href="mailto:samuelgracio@gmail.com">samuelgracio@gmail.com</a>.</p>
+</body>
+</html>
