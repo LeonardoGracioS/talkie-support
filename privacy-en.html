@@ -87,84 +87,72 @@ strong { color: var(--text); font-weight: 600; }
 </head>
 <body>
 <h1>Privacy policy</h1>
-<div class="date">Last updated: December 2026 (Talkie 5.0)</div>
+<div class="date">Last updated: December 7, 2026 (Talkie 5.0)</div>
 
-<p>Talkie is a communication aid for people living with ALS, people who are non-speaking, or who have difficulty speaking. Your privacy is our priority: Talkie has <strong>no server</strong>, and everything is processed on your device except the two optional services in section 3 (ElevenLabs and Anthropic's Claude), which only you can enable, with your own account.</p>
+<p>Talkie helps people who can no longer speak, or find it hard (ALS, aphasia, mutism…), take part in conversations. The app has no account, no server, no ads and no analytics. The publisher receives and keeps none of your data. Everything is processed on your iPhone, unless you turn on one of the two optional services yourself, ElevenLabs or Anthropic's Claude, with your own account.</p>
 
-<h2>1. Data We Collect and How</h2>
+<h2>What the app uses</h2>
 <ul>
-  <li><strong>Conversation transcripts</strong> — produced by iOS speech recognition running <strong>on the device</strong>. Stored only on your device (last 20 exchanges at most).</li>
-  <li><strong>Profile, memory and username</strong> — information you enter (interests, loved ones, notes). If AI suggestions are on, Talkie also reads your latest exchanges and notes a few useful facts (the "learned memory"); it summarizes your style the same way from the replies you pick. This is done by Apple Intelligence on the device, or by Claude if you turned it on (see section 3). The result stays on the device; you can view, edit or delete it at any time in Settings.</li>
-  <li><strong>Spoken phrases</strong> — the phrases you had Talkie say (last 60 of each kind), so you can repeat them quickly. Stored only on your device.</li>
-  <li><strong>People</strong> — names and relationships you give to the people who talk to you. Stored locally.</li>
-  <li><strong>Speaker voiceprints</strong> — to know who is talking, Talkie computes on the device a numeric representation of each speaker's voice (a vector of numbers, not an audio recording). They stay <strong>only on your device</strong>, are never transmitted, are excluded from iPhone backups, and can be erased at any time (Settings ▸ "Delete people and their voices").</li>
-  <li><strong>Prepared texts</strong> — passages you write in advance to read later. Stored only on your device. If they are read with the ElevenLabs voice, their text is sent to ElevenLabs like any spoken message.</li>
-  <li><strong>ElevenLabs and Anthropic API keys</strong> — voluntarily provided by the user. Stored in the iOS Keychain, on this device only: they are not included in iPhone backups.</li>
-  <li><strong>Voice samples</strong> — recordings of your voice that you make yourself in Talkie (Settings ▸ Voice ▸ My cloned voice) for voice cloning. They stay on the device until cloning, are sent to ElevenLabs only when you start the cloning, after consent, then deleted from the device once the voice is created.</li>
-  <li><strong>Microphone audio</strong> — processed in real time on the device for transcription and speaker recognition. Conversation audio is never recorded or transmitted. Only the voice samples you record yourself for cloning are kept (see above).</li>
+  <li><strong>The microphone</strong>: audio is processed live on the iPhone to transcribe the conversation and recognize who is speaking. Conversation audio is never recorded or sent. During a phone call, Talkie does not listen to the call (iOS doesn't allow it): it can only add the phrases you choose to speak.</li>
+  <li><strong>Transcripts</strong>: produced by iOS speech recognition, on the iPhone. Talkie keeps the last 20 exchanges and deletes older ones.</li>
+  <li><strong>Spoken phrases</strong>: the last 60 of each kind, so you can repeat them with one tap.</li>
+  <li><strong>People</strong>: the names and relationships you give to the people who talk to you.</li>
+  <li><strong>Speaker voiceprints</strong>: to know who is talking, Talkie computes on the iPhone a series of numbers that represents each speaker's voice. It is not a recording. Voiceprints never leave the iPhone and are not part of its backups.</li>
+  <li><strong>Your profile, memory and name</strong>: what you type in (interests, loved ones, notes). If suggested replies are on, Talkie also reads your latest exchanges to note a few useful facts (the "learned memory") and summarizes your style from the replies you pick. This is done by Apple Intelligence on the iPhone, or by Claude if you turned it on. You can view, edit or delete all of it in Settings.</li>
+  <li><strong>Your prepared texts</strong>: the passages you write to read out later.</li>
+  <li><strong>Your voice samples</strong>, if you clone your voice (Settings ▸ Voice ▸ My cloned voice): they stay on the iPhone until cloning, are sent to ElevenLabs when you start it, then deleted from the iPhone once the voice is created.</li>
+  <li><strong>Cloned-voice audio</strong>: phrases already spoken with ElevenLabs are kept on the iPhone (80 MB at most) so they can be said again without a new request.</li>
+  <li><strong>Your ElevenLabs and Anthropic API keys</strong>: stored in the iOS keychain, on this iPhone only.</li>
+</ul>
+<p>This data stays on the iPhone until you delete it, except for the limits given above. It is part of your iPhone backups (iCloud or computer), like any app's data, with three exceptions: voiceprints, API keys and cloned-voice audio. Talkie has no access to these backups.</p>
+<p>Talkie does not use the camera and collects no data about your face.</p>
+
+<h2>Why and who receives it</h2>
+<ul>
+  <li><strong>Purpose</strong>: transcribe the conversation, suggest fitting replies and speak them. The data is used for nothing else.</li>
+  <li><strong>Legal basis</strong>: for what happens on the iPhone, providing the service you ask for by using the app (GDPR article 6.1.b). For ElevenLabs and Claude, your consent, given on a dedicated screen before anything is sent (GDPR articles 6.1.a and 9.2.a: your messages may mention your health). You can withdraw it at any time by turning the service off in Settings.</li>
 </ul>
 
-<h2>2. How We Use Data</h2>
+<h3>Apple Intelligence (default, on the iPhone)</h3>
+<p>Suggested replies are generated by Apple Intelligence on your iPhone. Nothing leaves the iPhone for this.</p>
+
+<h3>ElevenLabs, Inc. (optional, off by default)</h3>
+<p>You turn it on yourself, with your account and API key, after a consent screen. Before cloning, you confirm that the voice is yours or that the person agreed. Talkie sends ElevenLabs the text to speak each time it talks with that voice, including prepared texts read with it. For cloning, and only when you start it, it sends your voice samples. The voice created stays in your ElevenLabs account, where you can delete it.</p>
+
+<h3>Anthropic, PBC: Claude (optional, off by default)</h3>
+<p>If you turn on "Claude" (Settings ▸ Suggested replies) with your API key and accept the consent screen, suggestions come from Claude instead of the iPhone's model. With each request, Talkie sends Anthropic the other person's last sentence, the last 2 exchanges (5 in "Several people" mode) with the names and relationships you gave, and the chosen tone. If "Use my profile and memory" is on, it adds your name, profile, memory, style summary and instructions. For the learned memory and the style summary, Claude also receives your recent exchanges and the replies you picked. If Claude does not answer, Talkie falls back to the iPhone's model.</p>
+
+<h3>Model downloads</h3>
+<p>To recognize who is speaking, Talkie downloads models once, on first use, from Hugging Face (huggingface.co). In the same way, iOS downloads the dictation models for the chosen language from Apple. These downloads send no audio, no text and no identifier. After that, the models work offline.</p>
+
 <ul>
-  <li><strong>Transcripts, profile, memory and speaker names</strong> — give the AI model context to suggest fitting replies (can be turned off: Settings ▸ "Use my profile and memory").</li>
-  <li><strong>Voiceprints</strong> — recognize which speaker is talking, especially in "Several people" mode.</li>
-  <li><strong>Message text</strong> — if ElevenLabs is enabled, text to be spoken is sent to ElevenLabs to be converted to audio in your voice.</li>
-  <li><strong>Voice samples</strong> — create your cloned voice at ElevenLabs, at your request.</li>
-  <li><strong>Latest exchanges</strong> — if Claude is enabled, they are sent to Anthropic to get reply suggestions (details in section 3).</li>
+  <li><strong>Recipients</strong>: ElevenLabs and Anthropic, only if you turn them on, under their privacy policies and your agreement with them. Requests go through your own account. As with any internet connection, these services, and Hugging Face and Apple for downloads, see your iPhone's IP address. Nobody else receives anything, and nothing is sent to the publisher.</li>
+  <li><strong>Outside the European Union</strong>: ElevenLabs, Anthropic and Hugging Face are in the United States. Data you send them is processed there as described in their privacy policies.</li>
+  <li><strong>Retention</strong>: on the iPhone, see the limits above. At ElevenLabs and Anthropic, it depends on their policies and your account settings.</li>
 </ul>
 
-<h2>3. Third-Party Sharing</h2>
-<h3>Apple Intelligence (default, on-device)</h3>
-<p>Reply suggestions are generated by Apple Intelligence <strong>entirely on your device</strong>. No data leaves your iPhone for this processing.</p>
-
-<h3>ElevenLabs, Inc. (optional)</h3>
-<p>Off by default. You turn it on yourself with your own account and your own API key, after a dedicated consent screen. Before cloning, you confirm that the voice is yours or that the person agreed. Data sent, each time Talkie speaks with this voice: the text to speak. For cloning, and only when you start it: samples of your voice. These requests go through your ElevenLabs account and are handled under <a href="https://elevenlabs.io/privacy" target="_blank" rel="noopener">ElevenLabs' privacy policy</a>.</p>
-
-<h3>Anthropic, PBC — Claude (optional)</h3>
-<p>Off by default. If you turn on "Claude" (Settings ▸ Suggested replies) with your own API key and accept the consent screen, suggestions are requested from Claude instead of the on-device model. Each time suggestions are requested, Talkie then sends Anthropic: the other person's last sentence, the last 2 exchanges (5 in "Several people" mode) with the names and relationships you gave, and the chosen tone. If "Use my profile and memory" is on, it adds your name, profile, memory, style summary and instructions. For the learned memory and style summary, Claude also receives your recent exchanges and the replies you picked. These requests go through your Anthropic account and are handled under <a href="https://www.anthropic.com/legal/privacy" target="_blank" rel="noopener">Anthropic's privacy policy</a>. If Claude doesn't answer, Talkie falls back to the on-device model. You can turn it off at any time in Settings.</p>
-
-<h3>Voice recognition model download</h3>
-<p>To recognize who is talking, Talkie downloads models from Hugging Face (huggingface.co) once, the first time they are needed. This download carries no personal data: no sound, no text, no identifier is sent. After that, the models run on the device without the network.</p>
-
-<h3>No other third party</h3>
-<p>Apart from these two optional services, Talkie does not share, sell or transmit any personal data.</p>
-
-<h2>4. Biometric and Facial Data</h2>
-<p>Talkie <strong>does not access the camera</strong> and collects no facial data. Voice data processed: speaker voiceprints (computed and kept only on the device, never transmitted) and, if you ask for it, samples of your voice sent to ElevenLabs for cloning.</p>
-
-<h2>5. Data Retention</h2>
+<h2>What the app doesn't do</h2>
 <ul>
-  <li><strong>Transcripts</strong> — last 20 exchanges; older ones are deleted automatically.</li>
-  <li><strong>Profile, memory, people, voiceprints and texts</strong> — on the device until you delete them.</li>
-  <li><strong>iPhone backup</strong> — as with any app, Talkie's data (history, profile, memory, people, phrases, texts, voice samples not yet cloned) is part of your iPhone's iCloud or computer backup, if you turned it on. That backup is yours: Talkie has no access to it. Voiceprints, API keys and cached audio are excluded.</li>
-  <li><strong>Export</strong> — Settings ▸ "Export my data" creates an unencrypted file (history, profile, memory, people, phrases, texts; no API keys) that you save wherever you choose, for example iCloud Drive. Talkie never sends it anywhere.</li>
-  <li><strong>API keys</strong> — in the iOS Keychain until deleted.</li>
-  <li><strong>Voice samples</strong> — on the device until cloning, then deleted once the cloned voice is created. The created voice stays in your ElevenLabs account, where you can delete it.</li>
-  <li><strong>Cloned voice audio</strong> — phrases already spoken with the ElevenLabs voice are cached on the device (about 80 MB at most) so they can be said again without sending them again. This cache is excluded from backups and erased by a reset.</li>
-  <li><strong>Conversation audio</strong> — not recorded.</li>
+  <li>No Talkie server, no analytics, no telemetry, no ads.</li>
+  <li>No tracking across apps, no advertising profile, no sale of data.</li>
 </ul>
 
-<h2>6. What We Do NOT Do</h2>
+<h2>Your choices and rights</h2>
+<p>You can withdraw access to the microphone or speech recognition at any time in the iPhone Settings app, under Apps ▸ Talkie, and turn ElevenLabs or Claude off in Talkie's settings. Talkie still works without them: replies come from the iPhone and the voice is iOS's.</p>
 <ul>
-  <li>No Talkie server: your data stays on your device (except the optional services above).</li>
-  <li>No analytics, telemetry or advertising.</li>
-  <li>No cross-app tracking.</li>
-  <li>No sale of data.</li>
+  <li>Settings ▸ "Export my data" creates an unencrypted file (history, profile, memory, people, phrases, texts, without API keys) that you save wherever you like. Talkie sends it nowhere.</li>
+  <li>Settings ▸ "Delete people and their voices" removes the people and their voiceprints.</li>
+  <li>Settings ▸ "Reset application" immediately and permanently deletes the history, profile, memory, people, voiceprints, texts, voice samples, kept audio, temporary files and both API keys. Deleting the app also erases all its data from the iPhone.</li>
 </ul>
+<p>The GDPR gives you the right to access your data, have it corrected or deleted, restrict or object to its use, and receive a copy. Since the publisher holds no data about you, there is nothing for him to provide, correct or delete. For what you sent to ElevenLabs or Anthropic, contact them from your account. You can also lodge a complaint with your data protection authority (in France, the CNIL: <a href="https://www.cnil.fr">cnil.fr</a>).</p>
 
-<h2>7. Microphone and Calls</h2>
-<p>The microphone is used for transcription and speaker recognition, on the device, and to record your voice samples if you clone your voice. During a phone call, Talkie does not listen to the call (iOS doesn't allow it); it can only add the phrases you choose to speak.</p>
+<h2>Children</h2>
+<p>Talkie asks for no age or identity and collects nothing about anyone, children included. ElevenLabs and Anthropic set their own age requirements for opening an account.</p>
 
-<h2>8. Deleting Your Data</h2>
-<p>Settings ▸ "Reset application" immediately and permanently deletes history, profile, memory, people, voiceprints, texts, voice samples, cached audio, temporary files and both API keys. Settings ▸ "Delete people and their voices" deletes only people and their voiceprints. What was already sent to ElevenLabs or Anthropic is managed from your account with them.</p>
+<h2>Changes to this policy</h2>
+<p>If this policy changes, the date at the top of the page changes too.</p>
 
-<h2>9. Children</h2>
-<p>Talkie is not intended for children under 13.</p>
-
-<h2>10. Changes to This Policy</h2>
-<p>We may update this policy; the date above will change accordingly.</p>
-
-<h2>11. Contact</h2>
-<p>For any privacy question: <a href="mailto:samuelgracio@gmail.com">samuelgracio@gmail.com</a></p>
+<h2>Contact</h2>
+<p>Talkie is published by Samuel Leonardo Gracio, in France, who is the controller of this processing under the GDPR. For any question or to exercise your rights: <a href="mailto:samuelgracio@gmail.com">samuelgracio@gmail.com</a>.</p>
 </body>
 </html>
