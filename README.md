@@ -25,6 +25,7 @@ This repo holds the public legal and support pages linked from the app and its A
 | Page | English | French |
 |------|---------|--------|
 | Privacy policy | [privacy-en.html](https://leonardogracios.github.io/talkie-support/privacy-en.html) | [privacy.html](https://leonardogracios.github.io/talkie-support/privacy.html) |
+| Privacy policy, other languages | [de](https://leonardogracios.github.io/talkie-support/privacy-de.html) · [es](https://leonardogracios.github.io/talkie-support/privacy-es.html) · [it](https://leonardogracios.github.io/talkie-support/privacy-it.html) · [nl](https://leonardogracios.github.io/talkie-support/privacy-nl.html) · [sv](https://leonardogracios.github.io/talkie-support/privacy-sv.html) · [da](https://leonardogracios.github.io/talkie-support/privacy-da.html) · [nb](https://leonardogracios.github.io/talkie-support/privacy-nb.html) | |
 | Support and FAQ | [support-en.html](https://leonardogracios.github.io/talkie-support/support-en.html) | [support.html](https://leonardogracios.github.io/talkie-support/support.html) |
 
 The app's source code is not in this repo.

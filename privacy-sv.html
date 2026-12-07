@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Talkie — Integritetspolicy</title>
+<style>
+html { color-scheme: light dark; background: var(--bg); }
+:root {
+  --bg: #f5f6fa;
+  --text: #1a1d2e;
+  --text-secondary: #6b7194;
+  --heading: #4f5fd4;
+  --link: #4a5ad4;
+  --link-hover: #3d4bb8;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1c1c1e;
+    --text: #f2f2f7;
+    --text-secondary: #aeaeb8;
+    --heading: #a8b4ff;
+    --link: #b4c0ff;
+    --link-hover: #d0d8ff;
+  }
+}
+:root.talkie-light {
+  --bg: #f5f6fa;
+  --text: #1a1d2e;
+  --text-secondary: #6b7194;
+  --heading: #4f5fd4;
+  --link: #4a5ad4;
+  --link-hover: #3d4bb8;
+}
+:root.talkie-dark {
+  --bg: #1c1c1e;
+  --text: #f2f2f7;
+  --text-secondary: #aeaeb8;
+  --heading: #a8b4ff;
+  --link: #b4c0ff;
+  --link-hover: #d0d8ff;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+}
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 24px 20px 40px;
+  min-height: 100%;
+  min-height: 100dvh;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  -webkit-text-size-adjust: 100%;
+}
+h1 { font-size: 24px; font-weight: 700; margin: 0 0 4px; color: var(--text); letter-spacing: -0.02em; }
+h2 { font-size: 18px; font-weight: 600; margin: 28px 0 10px; color: var(--heading); }
+h3 { font-size: 16px; font-weight: 600; margin: 22px 0 8px; color: var(--text); }
+.date { color: var(--text-secondary); font-size: 14px; margin-bottom: 24px; }
+p { margin: 0 0 12px; }
+ul { padding-left: 20px; margin: 0 0 12px; }
+li { margin-bottom: 8px; }
+a { color: var(--link); text-decoration: underline; text-underline-offset: 2px; }
+a:hover { color: var(--link-hover); }
+strong { color: var(--text); font-weight: 600; }
+</style>
+<script>
+(function(){
+  function sync(){
+    var dark = false;
+    try { dark = window.matchMedia("(prefers-color-scheme: dark)").matches; } catch (e) {}
+    document.documentElement.classList.remove("talkie-light","talkie-dark");
+    document.documentElement.classList.add(dark ? "talkie-dark" : "talkie-light");
+  }
+  sync();
+  try {
+    window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", sync);
+  } catch (e) {}
+})();
+</script>
+</head>
+<body>
+<h1>Integritetspolicy</h1>
+<div class="date">Senast uppdaterad: 7 december 2026 (Talkie 5.0)</div>
+
+<p>Talkie hjälper personer som inte längre kan tala, eller har svårt att tala (ALS, afasi, mutism …), att delta i samtal. Appen har inget konto, ingen server, ingen reklam och ingen analys. Appen skickar inga av dina data till utgivaren. Allt behandlas på din iPhone, utom om du själv slår på någon av de två valfria tjänsterna, ElevenLabs eller Claude från Anthropic, med ditt eget konto.</p>
+
+<h2>Vad appen använder</h2>
+<ul>
+  <li><strong>Mikrofonen</strong>: ljudet behandlas direkt på iPhone för att skriva ut samtalet och känna igen vem som talar. Samtalsljudet spelas aldrig in och skickas aldrig. Under ett telefonsamtal lyssnar Talkie inte på samtalet (iOS tillåter det inte): appen kan bara lägga till de fraser du väljer att säga.</li>
+  <li><strong>Utskrifter</strong>: görs av taligenkänningen i iOS, på iPhone. Talkie sparar de 20 senaste replikerna och raderar äldre.</li>
+  <li><strong>Sagda fraser</strong>: de 60 senaste av varje sort, så att du kan upprepa dem med ett tryck.</li>
+  <li><strong>Personer</strong>: de namn och relationer du anger för personerna som talar med dig.</li>
+  <li><strong>Röstavtryck för talare</strong>: för att veta vem som talar beräknar Talkie på iPhone en serie siffror som representerar varje talares röst. Det är ingen inspelning, men det är biometriska data. Röstavtrycken lämnar aldrig iPhone, ingår inte i dess säkerhetskopior och utgivaren har aldrig tillgång till dem. Berätta för personerna omkring dig att Talkie känner igen deras röst.</li>
+  <li><strong>Din profil, ditt minne och ditt namn</strong>: det du skriver in (intressen, närstående, anteckningar). Om föreslagna svar är på läser Talkie också dina senaste repliker för att notera några användbara fakta (det ”inlärda minnet”) och sammanfattar din stil utifrån de svar du väljer. Detta görs av Apple Intelligence på iPhone, eller av Claude om du har slagit på det. Du kan visa, ändra eller radera allt detta i Inställningar.</li>
+  <li><strong>Dina förberedda texter</strong>: de stycken du skriver för att läsa upp senare.</li>
+  <li><strong>Dina röstprover</strong>, som du spelar in med mikrofonen i Talkie om du klonar din röst (Inställningar ▸ Röst ▸ Min klonade röst): de stannar på iPhone fram till kloningen, skickas till ElevenLabs när du startar den och raderas sedan från iPhone när rösten har skapats.</li>
+  <li><strong>Ljud med den klonade rösten</strong>: fraser som redan har sagts med ElevenLabs sparas på iPhone (högst 80 MB) så att de kan sägas igen utan en ny förfrågan.</li>
+  <li><strong>Dina API-nycklar för ElevenLabs och Anthropic</strong>: lagras i nyckelringen i iOS, bara på den här iPhone.</li>
+</ul>
+<p>Dessa data stannar på iPhone tills du raderar dem, med undantag för de gränser som anges ovan. De ingår i säkerhetskopiorna av din iPhone (iCloud eller dator), precis som data från alla appar, med tre undantag: röstavtryck, API-nycklar och ljud med den klonade rösten. Talkie har ingen tillgång till dessa säkerhetskopior.</p>
+<p>Talkie använder inte kameran och samlar inte in några data om ditt ansikte.</p>
+
+<h2>Varför och vem som tar emot dem</h2>
+<ul>
+  <li><strong>Ändamål</strong>: skriva ut samtalet, föreslå passande svar och säga dem. Dina data används inte till något annat.</li>
+  <li><strong>Rättslig grund</strong>: för det som sker på iPhone, att tillhandahålla den tjänst du ber om genom att använda appen (artikel 6.1 b i GDPR). Föreslagna svar på iPhone startar först när du har godkänt på skärmen om Apple Intelligence. För ElevenLabs och Claude, ditt samtycke, som du ger på en särskild skärm innan något skickas (artikel 6.1 a och 9.2 a i GDPR: dina meddelanden kan nämna din hälsa). Du kan när som helst återkalla det genom att stänga av tjänsten i Inställningar.</li>
+<li><strong>Mottagare</strong>: ElevenLabs (<a href="https://elevenlabs.io/privacy">integritetspolicy</a>) och Anthropic (<a href="https://www.anthropic.com/legal/privacy">integritetspolicy</a>), bara om du slår på dem, enligt deras policyer och ditt avtal med dem. Deras policyer förpliktar dem att skydda dessa data minst lika väl som den här policyn gör. Förfrågningarna går via ditt eget konto. Som vid all internetanslutning ser dessa tjänster, och Hugging Face och Apple vid nedladdningar, IP-adressen till din iPhone. Ingen annan tar emot något.</li>
+<li><strong>Utanför Europeiska unionen</strong>: ElevenLabs, Anthropic och Hugging Face finns i USA. Genom att slå på dessa tjänster godkänner du att det du skickar till dem behandlas där; deras policyer beskriver vilka skyddsåtgärder som tillämpas.</li>
+<li><strong>Lagringstid</strong>: på iPhone, se gränserna ovan. Hos ElevenLabs och Anthropic beror den på deras policyer och inställningarna för ditt konto.</li>
+</ul>
+
+<h3>Apple Intelligence (standard, på iPhone)</h3>
+<p>Föreslagna svar skapas av Apple Intelligence på din iPhone. Ingenting lämnar iPhone för detta.</p>
+
+<h3>ElevenLabs, Inc. (valfritt, avstängt som standard)</h3>
+<p>Du slår på det själv, med ditt konto och din API-nyckel, efter en skärm för samtycke. Före kloningen bekräftar du att rösten är din eller att personen har gått med på det. Talkie skickar till ElevenLabs den text som ska sägas varje gång appen talar med den rösten, även förberedda texter som läses upp med den. För kloningen, och bara när du startar den, skickar appen dina röstprover och det namn du ger rösten. Den skapade rösten stannar i ditt ElevenLabs-konto, där du kan radera den.</p>
+
+<h3>Anthropic, PBC: Claude (valfritt, avstängt som standard)</h3>
+<p>Om du slår på ”Claude” (Inställningar ▸ Föreslagna svar) med din API-nyckel och godkänner skärmen för samtycke kommer förslagen från Claude i stället för från modellen på iPhone. Med varje förfrågan skickar Talkie till Anthropic den andra personens senaste mening, de 2 senaste replikerna (5 i läget ”Flera personer”) med de namn och relationer du har angett, och den valda tonen. Om ”Använd min profil och mitt minne” är på läggs ditt namn, din profil, ditt minne, sammanfattningen av din stil och dina instruktioner till. Oavsett om den inställningen är på eller inte får Claude också dina 10 senaste repliker, det aktuella inlärda minnet och de 30 senaste svaren du har valt, för att hålla det inlärda minnet och sammanfattningen av din stil uppdaterade. Om Claude inte svarar går Talkie tillbaka till modellen på iPhone.</p>
+
+<h3>Nedladdning av modeller</h3>
+<p>För att känna igen vem som talar laddar Talkie ned modeller en gång, första gången du slår på ”Flera personer”, från Hugging Face (huggingface.co). På samma sätt laddar iOS ned dikteringsmodellerna för det valda språket från Apple. Dessa nedladdningar skickar inget ljud, ingen text och ingen identifierare. Därefter fungerar modellerna utan internet.</p>
+
+<h2>Vad appen inte gör</h2>
+<ul>
+  <li>Ingen Talkie-server, ingen analys, ingen telemetri, ingen reklam.</li>
+  <li>Ingen spårning mellan appar, ingen reklamprofil, ingen försäljning av data.</li>
+<li>Apple ger utgivaren anonyma siffror om nedladdningar och, om du har slagit på ”Dela med apputvecklare” i Inställningar på iPhone, kraschrapporter utan ditt innehåll.</li>
+</ul>
+
+<h2>Dina val och rättigheter</h2>
+<p>Du kan när som helst ta bort åtkomsten till mikrofonen eller taligenkänningen i appen Inställningar på iPhone, under Appar ▸ Talkie, och stänga av ElevenLabs eller Claude i inställningarna i Talkie. Talkie fungerar även utan dem: svaren kommer från iPhone och rösten är en iOS-röst.</p>
+<ul>
+  <li>Inställningar ▸ ”Exportera mina data” skapar en okrypterad fil (historik, profil, minne, personer, fraser, texter, utan API-nycklar) som du sparar var du vill. Talkie skickar den ingenstans.</li>
+  <li>Inställningar ▸ ”Radera personer och deras röster” tar bort personerna och deras röstavtryck.</li>
+  <li>Inställningar ▸ ”Återställ appen” raderar omedelbart och permanent historiken, profilen, minnet, personerna, röstavtrycken, texterna, röstproverna, ljudet med den klonade rösten, de tillfälliga filerna och båda API-nycklarna. Om du raderar appen raderas också dess data från iPhone, utom de två API-nycklarna, som iOS kan behålla i sin nyckelring: använd ”Återställ appen” först för att radera dem.</li>
+</ul>
+<p>Dataskyddsförordningen (GDPR) ger dig rätt att få tillgång till dina data, få dem rättade eller raderade, begränsa eller invända mot hur de används och få en kopia. Utgivaren tar inte emot något från appen, så det finns inget för honom att lämna ut, rätta eller radera, förutom dina mejl (se nedan). För det du har skickat till ElevenLabs eller Anthropic kontaktar du dem via ditt konto. Du kan också lämna in ett klagomål till din dataskyddsmyndighet (i Frankrike CNIL: <a href="https://www.cnil.fr">cnil.fr</a>).</p>
+<p>Ett undantag: om du mejlar utgivaren eller använder ”Rapportera” skickas mejlet från din Mail-app med det du ser i det (för ”Rapportera”, det flaggade förslaget och den senaste meningen som hördes). Utgivaren sparar det så länge det behövs för att svara, högst ett år, och du kan be om att det raderas.</p>
+
+<h2>Barn</h2>
+<p>Talkie frågar inte efter ålder eller identitet och samlar inte in något om någon, inte heller om barn. ElevenLabs och Anthropic har egna ålderskrav för att öppna ett konto.</p>
+
+<h2>Ändringar av den här policyn</h2>
+<p>Om den här policyn ändras ändras också datumet högst upp på sidan.</p>
+
+<h2>Kontakt</h2>
+<p>Talkie ges ut av Samuel Leonardo Gracio, i Frankrike. Utgivaren har ingen tillgång till några av appens data; han är personuppgiftsansvarig för de mejl du skickar till honom. ElevenLabs och Anthropic är personuppgiftsansvariga för det du skickar till dem med ditt konto. För frågor eller för att utöva dina rättigheter: <a href="mailto:samuelgracio@gmail.com">samuelgracio@gmail.com</a>.</p>
+</body>
+</html>
