@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<title>Talkie — Activer les suggestions Claude</title>
+<title>Talkie — Activer les réponses proposées par Claude</title>
 <style>
 html { color-scheme: light dark; background: var(--bg); }
 :root {
@@ -89,11 +89,11 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0
 </script>
 </head>
 <body>
-<p class="back"><a href="support.html">← Support Talkie</a></p>
-<h1>Activer les suggestions Claude</h1>
-<div class="date">Guide Talkie 5.0, décembre 2026</div>
+<p class="back"><a href="support.html">← Aide</a></p>
+<h1>Activer les réponses proposées par Claude</h1>
+<div class="date">Guide Talkie 5.1, décembre 2026</div>
 
-<p>Par défaut, les trois réponses proposées par Talkie viennent d'Apple Intelligence, sur l'iPhone, sans rien envoyer. Vous pouvez à la place les demander à Claude, le modèle d'Anthropic, souvent plus naturel et plus proche de votre façon de parler.</p>
+<p>Par défaut, les trois réponses proposées par Talkie viennent d'Apple Intelligence sur l'iPhone et rien n'est envoyé. Vous pouvez les demander à la place à Claude, le modèle d'Anthropic. Ses réponses sont souvent plus naturelles et plus proches de votre façon de parler.</p>
 <p>C'est optionnel et désactivé par défaut. Avec Claude, vos derniers échanges partent chez Anthropic : lisez <a href="#envoi">ce qui est envoyé</a> avant d'activer.</p>
 
 <h2>1. Créer un compte sur la Claude Console</h2>
@@ -118,7 +118,7 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0
   <li>Lisez l'écran de consentement et acceptez si vous êtes d'accord.</li>
   <li>Collez la clé dans le champ <strong>Clé API Anthropic</strong>, puis touchez <strong>OK</strong>. Elle est gardée dans le trousseau de l'iPhone.</li>
 </ol>
-<p>Les réponses suivantes sont demandées à Claude. Si Claude ne répond pas dans les quatre secondes, Talkie prend celles de l'iPhone.</p>
+<p>Les réponses suivantes sont demandées à Claude. Si Claude ne répond pas dans les quatre secondes, Talkie prend celles d'Apple Intelligence quand l'iPhone l'a. Sans Apple Intelligence, Talkie attend Claude jusqu'à dix secondes.</p>
 
 <h2 id="envoi">Ce qui est envoyé à Anthropic</h2>
 <p>À chaque demande de réponses :</p>
@@ -132,7 +132,7 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0
 <p>Jamais envoyés : le son, vos empreintes vocales, vos textes préparés, votre clé ElevenLabs. Ces données passent par votre compte Anthropic et sont traitées selon la <a href="https://www.anthropic.com/legal/privacy" target="_blank" rel="noopener">politique de confidentialité d'Anthropic</a>. Voir aussi la <a href="privacy.html">politique de confidentialité de Talkie</a>.</p>
 
 <h2>Ce que ça coûte</h2>
-<p>Talkie utilise Claude Haiku 5.5, le modèle le moins cher d'Anthropic. En décembre 2026, il coûte 0,10 $ par million de jetons envoyés et 0,50 $ par million de jetons reçus. Une demande de réponses fait quelques centaines de jetons, soit environ un centième de centime. Avec 5 $ de crédit, vous pouvez demander des dizaines de milliers de séries de réponses. Ce sont des ordres de grandeur : votre consommation réelle s'affiche dans la Console.</p>
+<p>Talkie utilise Claude Haiku 5.5, le modèle le moins cher d'Anthropic. En décembre 2026, il coûte 0,10 $ par million de jetons envoyés et 0,50 $ par million de jetons reçus. Une demande de réponses fait quelques centaines de jetons, soit environ un centième de centime. Avec 5 $ de crédit, vous pouvez demander de plusieurs milliers à plusieurs dizaines de milliers de séries de réponses. Ce sont des ordres de grandeur : votre consommation réelle s'affiche dans la Console.</p>
 
 <h2>En cas de problème</h2>
 <h3>Les réponses ne changent pas, ou rien ne semble venir de Claude</h3>
@@ -149,6 +149,6 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0
 <p>Coupez Claude dans Réglages ▸ Réponses proposées : Talkie revient aux réponses calculées sur l'iPhone. Vous pouvez aussi supprimer la clé dans la Console.</p>
 
 <h2>Besoin d'aide ?</h2>
-<p>Écrivez à <a href="mailto:samuelgracio@gmail.com">samuelgracio@gmail.com</a>.</p>
+<p>Écrivez à <a href="mailto:contact@speakwithtalkie.com">contact@speakwithtalkie.com</a>.</p>
 </body>
 </html>

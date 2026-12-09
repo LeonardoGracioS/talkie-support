@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<!-- translated by Claude, native review pending -->
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Talkie — プライバシーポリシー</title>
+<style>
+html { color-scheme: light dark; background: var(--bg); }
+:root {
+  --bg: #f5f6fa;
+  --text: #1a1d2e;
+  --text-secondary: #6b7194;
+  --heading: #4f5fd4;
+  --link: #4a5ad4;
+  --link-hover: #3d4bb8;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1c1c1e;
+    --text: #f2f2f7;
+    --text-secondary: #aeaeb8;
+    --heading: #a8b4ff;
+    --link: #b4c0ff;
+    --link-hover: #d0d8ff;
+  }
+}
+:root.talkie-light {
+  --bg: #f5f6fa;
+  --text: #1a1d2e;
+  --text-secondary: #6b7194;
+  --heading: #4f5fd4;
+  --link: #4a5ad4;
+  --link-hover: #3d4bb8;
+}
+:root.talkie-dark {
+  --bg: #1c1c1e;
+  --text: #f2f2f7;
+  --text-secondary: #aeaeb8;
+  --heading: #a8b4ff;
+  --link: #b4c0ff;
+  --link-hover: #d0d8ff;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+}
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 24px 20px 40px;
+  min-height: 100%;
+  min-height: 100dvh;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  -webkit-text-size-adjust: 100%;
+}
+h1 { font-size: 24px; font-weight: 700; margin: 0 0 4px; color: var(--text); letter-spacing: -0.02em; }
+h2 { font-size: 18px; font-weight: 600; margin: 28px 0 10px; color: var(--heading); }
+h3 { font-size: 16px; font-weight: 600; margin: 22px 0 8px; color: var(--text); }
+.date { color: var(--text-secondary); font-size: 14px; margin-bottom: 24px; }
+p { margin: 0 0 12px; }
+ul { padding-left: 20px; margin: 0 0 12px; }
+li { margin-bottom: 8px; }
+a { color: var(--link); text-decoration: underline; text-underline-offset: 2px; }
+a:hover { color: var(--link-hover); }
+strong { color: var(--text); font-weight: 600; }
+</style>
+<script>
+(function(){
+  function sync(){
+    var dark = false;
+    try { dark = window.matchMedia("(prefers-color-scheme: dark)").matches; } catch (e) {}
+    document.documentElement.classList.remove("talkie-light","talkie-dark");
+    document.documentElement.classList.add(dark ? "talkie-dark" : "talkie-light");
+  }
+  sync();
+  try {
+    window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", sync);
+  } catch (e) {}
+})();
+</script>
+</head>
+<body>
+<h1>プライバシーポリシー</h1>
+<div class="date">最終更新日：2026年12月9日（Talkie 5.1）</div>
+
+<p>Talkieは、話すことができなくなった人や話すことが難しい人（ALS、失語症、脳卒中や喉頭摘出のあとなど）が会話に参加できるよう手助けするAppです。Talkieはコミュニケーションを補助するものであり、医療機器ではありません。このAppにはアカウントもサーバーもなく、広告も解析ツールもありません。Appがあなたのデータを開発者に送ることはありません。すべてはあなたのiPhoneの中で処理されます。ただし、2つの任意のサービス（ElevenLabs、またはAnthropicのClaude）のどちらかを、あなたが自分のアカウントで自らオンにした場合は除きます。</p>
+
+<h2>Appが使うもの</h2>
+<ul>
+  <li><strong>マイク</strong>：会話を文字起こしし、誰が話しているかを認識するため、音声はiPhoneの中でその場で処理されます。会話の音声が録音されたり送信されたりすることはありません。電話中、Talkieは通話を聞き取りません（iOSがそれを許可していません）。Talkieにできるのは、あなたが話すことを選んだフレーズを通話に加えることだけです。</li>
+  <li><strong>文字起こし</strong>：iPhoneの中で、iOSの音声認識によって作成されます。Talkieは直近20回のやりとりを保持し、それより古いものは削除します。</li>
+  <li><strong>話したフレーズ</strong>：種類ごとに直近60件。ワンタップでもう一度話せるようにするためです。</li>
+  <li><strong>話し相手</strong>：あなたに話しかける人に、あなたが付けた名前と間柄。</li>
+  <li><strong>話者の声紋</strong>：誰が話しているかを知るため、Talkieは話者それぞれの声を表す一連の数値をiPhoneの中で計算します。これは録音ではありませんが、生体データです。声紋がiPhoneの外に出ることはなく、iPhoneのバックアップにも含まれず、開発者が見ることもできません。Talkieが声を認識することを、周りの人に伝えておいてください。</li>
+  <li><strong>あなたのプロフィール、メモリ、名前</strong>：あなたが入力した内容（興味のあること、大切な人、メモ）。返答候補がオンの場合、Talkieは直近のやりとりも読み取って役に立ついくつかの事実を書き留め（「学習したメモリ」）、あなたが選んだ返答からあなたの話し方をまとめます。この処理は、iPhoneの中のApple Intelligenceが行います。Claudeをオンにした場合はClaudeが行います。これらはすべて、設定で確認、編集、削除できます。</li>
+  <li><strong>あなたが用意したテキスト</strong>：あとで読み上げるために書いた文章。</li>
+  <li><strong>あなたの声のサンプル</strong>：声を複製する場合（設定 ▸ 声 ▸ 複製した自分の声）に、Talkieの中でマイクを使って録音するものです。複製するまではiPhoneに残り、複製を始めるとElevenLabsに送信され、声が作成された時点でiPhoneから削除されます。</li>
+  <li><strong>複製した声の音声</strong>：ElevenLabsで一度話したフレーズは、新たにリクエストしなくてももう一度話せるよう、iPhoneに保存されます（最大80 MB）。</li>
+  <li><strong>あなたのElevenLabsとAnthropicのAPIキー</strong>：このiPhoneだけに、iOSのキーチェーンで保存されます。</li>
+</ul>
+<p>これらのデータは、上に書いた上限を除き、あなたが削除するまでiPhoneに残ります。ほかのAppのデータと同じように、iPhoneのバックアップ（iCloudまたはコンピュータ）に含まれます。ただし、声紋、APIキー、複製した声の音声の3つは例外です。Talkieがこれらのバックアップにアクセスすることはできません。</p>
+<p>Talkieはカメラを使わず、あなたの顔に関するデータを一切収集しません。</p>
+
+<h2>目的と受け取る者</h2>
+<ul>
+  <li><strong>目的</strong>：会話を文字起こしし、ふさわしい返答を提案し、それを読み上げること。データがほかの目的に使われることはありません。</li>
+  <li><strong>法的根拠</strong>：iPhoneの中で行われる処理については、あなたがAppを使うことで求めるサービスの提供です（GDPR〔EU一般データ保護規則〕第6条1項(b)）。iPhoneの中での返答候補は、Apple Intelligenceの画面であなたが同意してから始まります。ElevenLabsとClaudeについては、何かが送信される前に専用の画面で示されるあなたの同意です（GDPR第6条1項(a)および第9条2項(a)：あなたのメッセージに健康に関することが含まれる場合があるため）。設定でサービスをオフにすることで、いつでも同意を撤回できます。</li>
+<li><strong>受け取る者</strong>：ElevenLabs（<a href="https://elevenlabs.io/privacy">プライバシーポリシー</a>）とAnthropic（<a href="https://www.anthropic.com/legal/privacy">プライバシーポリシー</a>）。あなたがオンにした場合に限り、両社のポリシーとあなたと両社との契約に基づきます。リクエストはあなた自身のアカウントを通して送られます。どのインターネット接続とも同じく、これらのサービス、またダウンロードの際にはHugging FaceとAppleにも、あなたのiPhoneのIPアドレスがわかります。それ以外の誰も、何も受け取りません。</li>
+<li><strong>欧州連合（EU）の外への移転</strong>：ElevenLabs、Anthropic、Hugging Faceは米国にあります。これらのサービスをオンにすることで、あなたが送信する内容が米国で処理されることに同意したことになります。適用される保護措置は、各社のポリシーに記載されています。</li>
+<li><strong>保存期間</strong>：iPhoneの中については、上に書いた上限をご覧ください。ElevenLabsとAnthropicでは、各社のポリシーとあなたのアカウントの設定によります。</li>
+</ul>
+
+<h3>Apple Intelligence（初期設定、iPhoneの中で処理）</h3>
+<p>返答候補は、あなたのiPhoneの中のApple Intelligenceが作成します。このために何かがiPhoneの外に出ることはありません。</p>
+
+<h3>ElevenLabs, Inc.（任意、初期設定ではオフ）</h3>
+<p>同意の画面のあと、あなたが自分のアカウントとAPIキーで自らオンにします。複製の前に、その声があなた自身のものであること、または本人が同意していることを確認していただきます。Talkieはその声で話すたびに、読み上げるテキスト（その声で読み上げる用意したテキストを含む）をElevenLabsに送ります。複製の際には、複製を始めたときに限り、あなたの声のサンプルと、あなたがその声に付けた名前を送ります。作成された声はあなたのElevenLabsアカウントに残り、そこで削除できます。</p>
+
+<h3>Anthropic, PBC：Claude（任意、初期設定ではオフ）</h3>
+<p>あなたがAPIキーを使って「Claude」（設定 ▸ 返答候補）をオンにし、同意の画面で承諾すると、返答候補はiPhoneのモデルではなくClaudeから届きます。リクエストのたびに、Talkieは次の内容をAnthropicに送ります：相手が最後に話した文、直近2回のやりとり（「複数人で会話」モードでは5回）とあなたが付けた名前と間柄、選んだトーン。「プロフィールとメモリを使用」がオンの場合は、あなたの名前、プロフィール、メモリ、話し方のまとめ、指示も加えます。この設定がオンかどうかにかかわらず、学習したメモリと話し方のまとめを最新に保つため、Claudeはあなたの直近10回のやりとり、現在の学習したメモリ、あなたが選んだ直近30件の返答も受け取ります。Claudeが応答しない場合、TalkieはiPhoneのモデルに切り替えます。</p>
+
+<h3>モデルのダウンロード</h3>
+<p>誰が話しているかを認識するため、Talkieは「複数人で会話」を初めてオンにしたときに一度だけ、Hugging Face（huggingface.co）からモデルをダウンロードします。同じように、iOSは選んだ言語の音声入力モデルをAppleからダウンロードします。これらのダウンロードで、音声、テキスト、識別子が送られることはありません。その後、モデルはオフラインで動作します。</p>
+
+<h2>Appがしないこと</h2>
+<ul>
+  <li>Talkieのサーバー、解析、テレメトリ、広告はありません。</li>
+  <li>App間のトラッキング、広告用のプロファイル作成、データの販売は行いません。</li>
+<li>Appleは開発者に、匿名のダウンロード数を提供します。また、iPhoneの設定で「App デベロッパと共有」をオンにしている場合は、あなたが入力した内容を含まないクラッシュレポートを提供します。</li>
+</ul>
+
+<h2>あなたの選択と権利</h2>
+<p>マイクや音声認識へのアクセスは、iPhoneの「設定」Appの「アプリ ▸ Talkie」でいつでも取り消せます。ElevenLabsやClaudeは、Talkieの設定でオフにできます。これらがなくてもTalkieは使えます。その場合、返答候補はiPhoneが作成し、声はiPhoneの声になります。</p>
+<ul>
+  <li>設定 ▸「データを書き出す」：暗号化されていないファイル（履歴、プロフィール、メモリ、話し相手、フレーズ、テキスト。APIキーは除く）を作成し、好きな場所に保存できます。Talkieがこのファイルをどこかに送ることはありません。</li>
+  <li>設定 ▸「登録した人と声を削除」：話し相手とその声紋を削除します。</li>
+  <li>設定 ▸「Appをリセット」：履歴、プロフィール、メモリ、話し相手、声紋、テキスト、声のサンプル、複製した声の音声、一時ファイル、2つのAPIキーを、すぐに完全に削除します。Appを削除すると、そのデータもiPhoneから消去されます。ただし2つのAPIキーは、iOSがキーチェーンに残すことがあります。これらを消去するには、先に「Appをリセット」を使ってください。</li>
+</ul>
+<p>GDPRは、あなたのデータについて、アクセスする権利、訂正または消去を求める権利、利用の制限を求める権利、利用に異議を述べる権利、写しを受け取る権利を認めています。開発者はAppから何も受け取らないため、あなたからのメールを除き（下記参照）、提供、訂正、削除できるものはありません。ElevenLabsやAnthropicに送った内容については、あなたのアカウントから各社にお問い合わせください。また、データ保護機関に苦情を申し立てることもできます（フランスではCNIL：<a href="https://www.cnil.fr">cnil.fr</a>）。</p>
+<p>例外が1つあります。開発者にメールを送った場合や「報告」を使った場合、メールはあなたのメールAppから、画面に表示された内容のまま送信されます（「報告」の場合は、報告した返答候補と最後に聞き取った文）。開発者は返信に必要な期間、最長1年間これを保管します。削除を求めることもできます。</p>
+
+<h2>子ども</h2>
+<p>Talkieは年齢や身元を尋ねることはなく、子どもを含め、誰についても何も収集しません。アカウントの作成に必要な年齢は、ElevenLabsとAnthropicがそれぞれ定めています。</p>
+
+<h2>このポリシーの変更</h2>
+<p>このポリシーが変更された場合、ページ上部の日付も変わります。</p>
+
+<h2>お問い合わせ</h2>
+<p>Talkieは、フランスのSamuel Leonardo Gracioが開発・公開しています。開発者はAppのデータに一切アクセスできません。開発者は、あなたから受け取るメールについての管理者（データ管理者）です。これらのメールとお問い合わせフォームから送られたメッセージはGmailのメールボックスに届くため、米国のGoogleが保管します。あなたが自分のアカウントでElevenLabsとAnthropicに送った内容については、両社が管理者です。ご質問や権利の行使については、こちらまで：<a href="mailto:contact@speakwithtalkie.com">contact@speakwithtalkie.com</a></p>
+</body>
+</html>

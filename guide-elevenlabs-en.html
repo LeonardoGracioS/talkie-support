@@ -89,20 +89,20 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0
 </script>
 </head>
 <body>
-<p class="back"><a href="support-en.html">← Talkie support</a></p>
+<p class="back"><a href="support-en.html">← Help</a></p>
 <h1>Clone my voice with ElevenLabs</h1>
-<div class="date">Talkie 5.0 guide, December 2026</div>
+<div class="date">Talkie 5.1 guide, December 2026</div>
 
-<p>Talkie can speak with your own voice through ElevenLabs, a paid service separate from Talkie. It's optional: without ElevenLabs, Talkie speaks with an iOS voice or your Apple Personal Voice, and sends nothing.</p>
+<p>Talkie can speak with your own voice through ElevenLabs. It's a paid service separate from Talkie and it is optional. Without ElevenLabs, Talkie speaks with an iPhone voice or your iOS Personal Voice and sends nothing.</p>
 <p>Allow about twenty minutes. Steps 1 to 3 happen on the ElevenLabs website, which is easier on a computer or tablet.</p>
-<p class="note">If your voice is changing with your condition, record your samples early, while it still sounds like you. You can turn the cloned voice on later.</p>
+<p class="note">If your voice is changing with your condition, record your samples early while it still sounds like you. You can turn the cloned voice on later.</p>
 
 <h2>1. Create an ElevenLabs account</h2>
 <p>Go to <a href="https://elevenlabs.io" target="_blank" rel="noopener">elevenlabs.io</a> and sign up with your email address.</p>
 
 <h2>2. Pick a plan that allows cloning</h2>
 <p>Instant Voice Cloning needs the Starter plan or higher. In December 2026, Starter costs $6 a month ($1 the first month). Prices change: check <a href="https://elevenlabs.io/pricing" target="_blank" rel="noopener">elevenlabs.io/pricing</a>.</p>
-<p>If you live with ALS or speech loss, ElevenLabs also offers free access to its Pro plan through its <a href="https://elevenlabs.io/impact-program" target="_blank" rel="noopener">Impact Program</a>. You apply on their website, with a free account.</p>
+<p>If you live with ALS or speech loss, ElevenLabs also offers free access to its Pro plan through its <a href="https://elevenlabs.io/impact-program" target="_blank" rel="noopener">Impact Program</a>. You apply on their website with a free account.</p>
 
 <h2>3. Create an API key</h2>
 <ol>
@@ -124,37 +124,37 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0
 <h3>With Talkie (easiest)</h3>
 <ol>
   <li>Stay on the <strong>Settings ▸ Voice ▸ My cloned voice</strong> page.</li>
-  <li>Tap <strong>Record a sample</strong> and read a text out loud, somewhere quiet. One to two minutes in total is enough, split into several samples if you like.</li>
+  <li>Tap <strong>Record a sample</strong> and read a text out loud somewhere quiet. One to two minutes in total is enough. You can split it into several samples.</li>
   <li>Name the voice and confirm that it's your voice, or that the person agreed.</li>
   <li>Tap <strong>Clone voice</strong>. The samples are sent to ElevenLabs, then deleted from the iPhone once the voice is created.</li>
 </ol>
 <h3>With a voice already made on ElevenLabs</h3>
-<p>If you already have a voice on ElevenLabs, for example made from old recordings or videos, copy its identifier (Voice ID) from your voice list on the website. Paste it into the <strong>Existing voice: Voice ID</strong> field on the My cloned voice page. In that case the key only needs read access to Voices.</p>
+<p>You may already have a voice on ElevenLabs (made from old recordings or videos for example). Copy its identifier (Voice ID) from your voice list on the website. Paste it into the <strong>Existing voice: Voice ID</strong> field on the My cloned voice page. In that case the key only needs read access to Voices.</p>
 
 <h2>What it costs</h2>
-<p>Each phrase said with the cloned voice uses ElevenLabs credit, based on the number of characters. In December 2026, the Starter plan covers about 75,000 characters a month with the model Talkie uses, roughly 75 minutes of speech. Talkie keeps the audio of phrases already said (quick phrases, texts) on the iPhone so you don't pay for them twice.</p>
-<p>When the month's credit runs out, Talkie keeps speaking with the iOS voice. You can follow your usage on the ElevenLabs website.</p>
+<p>Each phrase said with the cloned voice uses ElevenLabs credit based on the number of characters. In December 2026, the Starter plan covers about 75,000 characters a month with the model Talkie uses, roughly 75 minutes of speech. Talkie keeps the audio of phrases already said (quick phrases, texts) on the iPhone so you don't pay for them twice.</p>
+<p>When the month's credit runs out, Talkie keeps speaking with the iPhone voice. You can track your usage on the ElevenLabs website.</p>
 
 <h2>Troubleshooting</h2>
 <h3>"Cloned voice unavailable"</h3>
-<p>Talkie couldn't get the audio from ElevenLabs and said the phrase with the iOS voice. The usual causes:</p>
+<p>Talkie couldn't get the audio from ElevenLabs and said the phrase with the iPhone voice. The usual causes:</p>
 <ul>
   <li>the key is wrong, incomplete or was deleted;</li>
   <li>the key lacks the <strong>Text to Speech</strong> or <strong>Voices</strong> permission;</li>
   <li>the month's credit is used up, or the plan doesn't allow this voice;</li>
-  <li>the iPhone has no network.</li>
+  <li>the iPhone is offline.</li>
 </ul>
 <h3>The key contains a dash or starts with <code>sk-ant-</code></h3>
 <p>That's not an ElevenLabs key. An ElevenLabs key starts with <code>sk_</code>, with an underscore. A key starting with <code>sk-ant-</code> is an Anthropic key: it belongs in the Claude setting.</p>
 <h3>Cloning fails</h3>
 <p>Check that your plan is Starter or higher, that the key has write access to Voices, and that your samples add up to at least one minute.</p>
-<h3>Stopping</h3>
+<h3>Turning it off</h3>
 <p>In Talkie, choose <strong>iPhone voice</strong> in Settings ▸ Voice ▸ Voice used. At ElevenLabs, you can delete the voice, delete the key and cancel the subscription.</p>
 
 <h2>What is sent</h2>
 <p>When the cloned voice is on, Talkie sends ElevenLabs the text of each phrase to say. For cloning, and only when you start it, it sends your samples. Nothing else: not the listening, not the conversations, not your profile. Details in the <a href="privacy-en.html">privacy policy</a>.</p>
 
 <h2>Need help?</h2>
-<p>Email <a href="mailto:samuelgracio@gmail.com">samuelgracio@gmail.com</a>.</p>
+<p>Email <a href="mailto:contact@speakwithtalkie.com">contact@speakwithtalkie.com</a>.</p>
 </body>
 </html>

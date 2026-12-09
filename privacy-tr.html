@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<!-- translated by Claude, native review pending -->
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Talkie — Gizlilik Politikası</title>
+<style>
+html { color-scheme: light dark; background: var(--bg); }
+:root {
+  --bg: #f5f6fa;
+  --text: #1a1d2e;
+  --text-secondary: #6b7194;
+  --heading: #4f5fd4;
+  --link: #4a5ad4;
+  --link-hover: #3d4bb8;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1c1c1e;
+    --text: #f2f2f7;
+    --text-secondary: #aeaeb8;
+    --heading: #a8b4ff;
+    --link: #b4c0ff;
+    --link-hover: #d0d8ff;
+  }
+}
+:root.talkie-light {
+  --bg: #f5f6fa;
+  --text: #1a1d2e;
+  --text-secondary: #6b7194;
+  --heading: #4f5fd4;
+  --link: #4a5ad4;
+  --link-hover: #3d4bb8;
+}
+:root.talkie-dark {
+  --bg: #1c1c1e;
+  --text: #f2f2f7;
+  --text-secondary: #aeaeb8;
+  --heading: #a8b4ff;
+  --link: #b4c0ff;
+  --link-hover: #d0d8ff;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+}
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 24px 20px 40px;
+  min-height: 100%;
+  min-height: 100dvh;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  -webkit-text-size-adjust: 100%;
+}
+h1 { font-size: 24px; font-weight: 700; margin: 0 0 4px; color: var(--text); letter-spacing: -0.02em; }
+h2 { font-size: 18px; font-weight: 600; margin: 28px 0 10px; color: var(--heading); }
+h3 { font-size: 16px; font-weight: 600; margin: 22px 0 8px; color: var(--text); }
+.date { color: var(--text-secondary); font-size: 14px; margin-bottom: 24px; }
+p { margin: 0 0 12px; }
+ul { padding-left: 20px; margin: 0 0 12px; }
+li { margin-bottom: 8px; }
+a { color: var(--link); text-decoration: underline; text-underline-offset: 2px; }
+a:hover { color: var(--link-hover); }
+strong { color: var(--text); font-weight: 600; }
+</style>
+<script>
+(function(){
+  function sync(){
+    var dark = false;
+    try { dark = window.matchMedia("(prefers-color-scheme: dark)").matches; } catch (e) {}
+    document.documentElement.classList.remove("talkie-light","talkie-dark");
+    document.documentElement.classList.add(dark ? "talkie-dark" : "talkie-light");
+  }
+  sync();
+  try {
+    window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", sync);
+  } catch (e) {}
+})();
+</script>
+</head>
+<body>
+<h1>Gizlilik politikası</h1>
+<div class="date">Son güncelleme: 9 Aralık 2026 (Talkie 5.1)</div>
+
+<p>Talkie, artık konuşamayan veya konuşmakta zorlanan kişilerin (ALS, afazi, felç ya da gırtlağın alınması sonrası…) sohbetlere katılmasına yardımcı olur. Talkie bir iletişim yardımcısıdır, tıbbi cihaz değildir. Uygulamada hesap, sunucu, reklam ve analiz aracı yoktur. Uygulama verilerinizin hiçbirini yayıncıya göndermez. İki isteğe bağlı hizmetten birini, ElevenLabs'i veya Anthropic'in Claude'unu, kendi hesabınızla kendiniz açmadığınız sürece her şey iPhone'unuzda işlenir.</p>
+
+<h2>Uygulamanın kullandıkları</h2>
+<ul>
+  <li><strong>Mikrofon</strong>: Ses, konuşmayı yazıya dökmek ve kimin konuştuğunu tanımak için iPhone'da anlık olarak işlenir. Konuşmanın sesi asla kaydedilmez veya gönderilmez. Telefon görüşmesi sırasında Talkie görüşmeyi dinlemez (iOS buna izin vermez): Yalnızca seslendirmeyi seçtiğiniz ifadeleri görüşmeye ekleyebilir.</li>
+  <li><strong>Dökümler</strong>: iPhone'da, iOS konuşma tanıma özelliğiyle oluşturulur. Talkie son 20 konuşmayı saklar, daha eskilerini siler.</li>
+  <li><strong>Söylenen ifadeler</strong>: Her türden son 60 ifade. Böylece onları tek dokunuşla tekrarlayabilirsiniz.</li>
+  <li><strong>Kişiler</strong>: Sizinle konuşan kişilere verdiğiniz adlar ve ilişkiler.</li>
+  <li><strong>Konuşmacıların ses izleri</strong>: Kimin konuştuğunu bilmek için Talkie, iPhone'da her konuşmacının sesini temsil eden bir dizi sayı hesaplar. Bu bir ses kaydı değildir, ama biyometrik veridir. Ses izleri iPhone'dan asla çıkmaz, iPhone yedeklerine dahil edilmez ve yayıncı bunlara hiçbir zaman erişemez. Çevrenizdeki kişilere Talkie'nin seslerini tanıdığını söyleyin.</li>
+  <li><strong>Profiliniz, belleğiniz ve adınız</strong>: Yazdığınız bilgiler (ilgi alanları, yakınlarınız, notlar). Önerilen yanıtlar açıksa Talkie ayrıca birkaç faydalı bilgiyi not etmek için son konuşmalarınızı okur (“öğrenilen bellek”) ve seçtiğiniz yanıtlardan tarzınızın bir özetini çıkarır. Bunu iPhone'da Apple Intelligence yapar, Claude'u açtıysanız Claude yapar. Bunların hepsini Ayarlar'da görüntüleyebilir, düzenleyebilir veya silebilirsiniz.</li>
+  <li><strong>Hazırladığınız metinler</strong>: Daha sonra sesli okutmak için yazdığınız bölümler.</li>
+  <li><strong>Ses örnekleriniz</strong>: Sesinizi klonlarsanız (Ayarlar ▸ Ses ▸ Klonlanmış sesim) Talkie'de mikrofonla kaydettiğiniz örnekler. Klonlamaya kadar iPhone'da kalır, klonlamayı başlattığınızda ElevenLabs'e gönderilir, ses oluşturulduktan sonra iPhone'dan silinir.</li>
+  <li><strong>Klonlanmış sesle üretilen ses kayıtları</strong>: ElevenLabs ile daha önce seslendirilen ifadeler, yeni bir istek göndermeden tekrar söylenebilmeleri için iPhone'da saklanır (en fazla 80 MB).</li>
+  <li><strong>ElevenLabs ve Anthropic API anahtarlarınız</strong>: Yalnızca bu iPhone'da, iOS anahtar zincirinde saklanır.</li>
+</ul>
+<p>Bu veriler, yukarıda belirtilen sınırlar dışında, siz silene kadar iPhone'da kalır. Her uygulamanın verileri gibi iPhone yedeklerinize (iCloud veya bilgisayar) dahildir. Üç istisna vardır: ses izleri, API anahtarları ve klonlanmış sesle üretilen ses kayıtları. Talkie'nin bu yedeklere erişimi yoktur.</p>
+<p>Talkie kamerayı kullanmaz ve yüzünüz hakkında hiçbir veri toplamaz.</p>
+
+<h2>Neden kullanılır ve kimlere gider</h2>
+<ul>
+  <li><strong>Amaç</strong>: Konuşmayı yazıya dökmek, uygun yanıtlar önermek ve bunları seslendirmek. Veriler başka hiçbir amaçla kullanılmaz.</li>
+  <li><strong>Hukuki dayanak</strong>: iPhone'da gerçekleşenler için, uygulamayı kullanarak talep ettiğiniz hizmetin sunulması (Avrupa Birliği Genel Veri Koruma Tüzüğü, GDPR, Madde 6(1)(b)). iPhone'daki önerilen yanıtlar ancak Apple Intelligence ekranında onay verdikten sonra başlar. ElevenLabs ve Claude için, herhangi bir şey gönderilmeden önce ayrı bir ekranda verdiğiniz rıza (GDPR Madde 6(1)(a) ve 9(2)(a): Mesajlarınız sağlığınızdan söz edebilir). Bu rızayı, hizmeti Ayarlar'da kapatarak istediğiniz zaman geri çekebilirsiniz.</li>
+<li><strong>Alıcılar</strong>: ElevenLabs (<a href="https://elevenlabs.io/privacy">gizlilik politikası</a>) ve Anthropic (<a href="https://www.anthropic.com/legal/privacy">gizlilik politikası</a>), yalnızca siz açarsanız, kendi politikaları ve onlarla yaptığınız sözleşme çerçevesinde. İstekler kendi hesabınız üzerinden gider. Her internet bağlantısında olduğu gibi, bu hizmetler ve indirmeler için Hugging Face ile Apple, iPhone'unuzun IP adresini görür. Başka hiç kimse bir şey almaz.</li>
+<li><strong>Avrupa Birliği dışı</strong>: ElevenLabs, Anthropic ve Hugging Face Amerika Birleşik Devletleri'ndedir. Bu hizmetleri açarak onlara gönderdiklerinizin orada işlenmesini kabul edersiniz. Uygulanan güvenceler kendi politikalarında açıklanır.</li>
+<li><strong>Saklama süresi</strong>: iPhone'da, yukarıdaki sınırlara bakın. ElevenLabs ve Anthropic'te, kendi politikalarına ve hesap ayarlarınıza bağlıdır.</li>
+</ul>
+
+<h3>Apple Intelligence (varsayılan, iPhone'da)</h3>
+<p>Önerilen yanıtlar iPhone'unuzda Apple Intelligence tarafından oluşturulur. Bunun için iPhone'dan hiçbir şey çıkmaz.</p>
+
+<h3>ElevenLabs, Inc. (isteğe bağlı, varsayılan olarak kapalı)</h3>
+<p>Bu hizmeti, bir onay ekranından sonra, kendi hesabınız ve API anahtarınızla kendiniz açarsınız. Klonlamadan önce sesin size ait olduğunu veya kişinin onay verdiğini doğrularsınız. Talkie bu sesle her konuştuğunda seslendirilecek metni ElevenLabs'e gönderir. Bu sesle okunan hazırladığınız metinler de buna dahildir. Klonlama için, yalnızca siz başlattığınızda, ses örneklerinizi ve sese verdiğiniz adı gönderir. Oluşturulan ses ElevenLabs hesabınızda kalır ve onu orada silebilirsiniz.</p>
+
+<h3>Anthropic, PBC: Claude (isteğe bağlı, varsayılan olarak kapalı)</h3>
+<p>API anahtarınızla “Claude” seçeneğini (Ayarlar ▸ Önerilen yanıtlar) açar ve onay ekranını kabul ederseniz, öneriler iPhone'un modeli yerine Claude'dan gelir. Her istekte Talkie, Anthropic'e şunları gönderir: karşınızdaki kişinin son cümlesi, verdiğiniz adlar ve ilişkilerle birlikte son 2 konuşma (“Birkaç kişi” modunda 5) ve seçilen ton. “Profilimi ve belleğimi kullan” açıksa adınızı, profilinizi, belleğinizi, tarz özetinizi ve talimatlarınızı da ekler. Bu ayar açık olsun ya da olmasın, öğrenilen belleği ve tarz özetini güncel tutmak için Claude ayrıca son 10 konuşmanızı, mevcut öğrenilen belleği ve seçtiğiniz son 30 yanıtı alır. Claude yanıt vermezse Talkie iPhone'un modeline geri döner.</p>
+
+<h3>Model indirmeleri</h3>
+<p>Kimin konuştuğunu tanımak için Talkie, “Birkaç kişi” seçeneğini ilk kez açtığınızda modelleri bir kez Hugging Face'ten (huggingface.co) indirir. Aynı şekilde iOS da seçilen dil için dikte modellerini Apple'dan indirir. Bu indirmeler hiçbir ses, metin veya tanımlayıcı göndermez. Bundan sonra modeller çevrimdışı çalışır.</p>
+
+<h2>Uygulamanın yapmadıkları</h2>
+<ul>
+  <li>Talkie sunucusu, analiz, telemetri ve reklam yoktur.</li>
+  <li>Uygulamalar arası izleme, reklam profili ve veri satışı yoktur.</li>
+<li>Apple, yayıncıya anonim indirme sayılarını ve iPhone Ayarlar'ında “Uygulama Geliştiricileriyle Paylaş” seçeneğini açtıysanız içeriğinizi içermeyen çökme raporlarını sağlar.</li>
+</ul>
+
+<h2>Seçimleriniz ve haklarınız</h2>
+<p>Mikrofon veya konuşma tanıma erişimini istediğiniz zaman iPhone'un Ayarlar uygulamasında, Uygulamalar ▸ Talkie bölümünden geri alabilirsiniz. ElevenLabs'i veya Claude'u da Talkie'nin ayarlarından kapatabilirsiniz. Talkie bunlar olmadan da çalışır: Yanıtlar iPhone'dan gelir ve ses bir iPhone sesidir.</p>
+<ul>
+  <li>Ayarlar ▸ “Verilerimi dışa aktar”, istediğiniz yere kaydedebileceğiniz şifrelenmemiş bir dosya oluşturur (geçmiş, profil, bellek, kişiler, ifadeler, metinler; API anahtarları hariç). Talkie bu dosyayı hiçbir yere göndermez.</li>
+  <li>Ayarlar ▸ “Kişileri ve seslerini sil”, kişileri ve ses izlerini kaldırır.</li>
+  <li>Ayarlar ▸ “Uygulamayı sıfırla”, geçmişi, profili, belleği, kişileri, ses izlerini, metinleri, ses örneklerini, klonlanmış sesle üretilen ses kayıtlarını, geçici dosyaları ve iki API anahtarını hemen ve kalıcı olarak siler. Uygulamayı silmek de verilerini iPhone'dan siler. Bunun tek istisnası, iOS'un anahtar zincirinde tutabileceği iki API anahtarıdır: Bunları silmek için önce “Uygulamayı sıfırla” seçeneğini kullanın.</li>
+</ul>
+<p>GDPR size verilerinize erişme, bunları düzelttirme veya sildirme, kullanımlarını kısıtlama veya itiraz etme ve bir kopyasını alma hakkı tanır. Yayıncı uygulamadan hiçbir şey almadığı için, e-postalarınız dışında (aşağıya bakın) size sağlayacağı, düzelteceği veya sileceği bir şey yoktur. ElevenLabs'e veya Anthropic'e gönderdikleriniz için hesabınız üzerinden onlarla iletişime geçin. Ayrıca veri koruma otoritenize şikâyette bulunabilirsiniz (Fransa'da CNIL: <a href="https://www.cnil.fr">cnil.fr</a>).</p>
+<p>Bir istisna var: Yayıncıya e-posta gönderirseniz veya “Bildir” özelliğini kullanırsanız, e-posta Mail uygulamanızdan, içinde gördüğünüz bilgilerle gider (“Bildir” için: işaretlenen öneri ve duyulan son cümle). Yayıncı bu e-postayı yanıtlamak için gereken süre boyunca, en fazla bir yıl saklar. Silinmesini isteyebilirsiniz.</p>
+
+<h2>Çocuklar</h2>
+<p>Talkie yaş veya kimlik sormaz ve çocuklar dahil hiç kimse hakkında hiçbir şey toplamaz. ElevenLabs ve Anthropic, hesap açmak için kendi yaş koşullarını belirler.</p>
+
+<h2>Bu politikadaki değişiklikler</h2>
+<p>Bu politika değişirse sayfanın üstündeki tarih de değişir.</p>
+
+<h2>İletişim</h2>
+<p>Talkie, Fransa'da Samuel Leonardo Gracio tarafından yayımlanmaktadır. Yayıncının uygulamanın hiçbir verisine erişimi yoktur. Kendisine gönderdiğiniz e-postaların veri sorumlusu odur. Bu e-postalar ve iletişim formu aracılığıyla gönderilen mesajlar bir Gmail posta kutusuna gelir. Bu nedenle Amerika Birleşik Devletleri'nde Google tarafından tutulur. ElevenLabs ve Anthropic, hesabınızla onlara gönderdiklerinizin veri sorumlusudur. Her türlü soru için veya haklarınızı kullanmak için: <a href="mailto:contact@speakwithtalkie.com">contact@speakwithtalkie.com</a>.</p>
+</body>
+</html>

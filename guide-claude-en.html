@@ -89,11 +89,11 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0
 </script>
 </head>
 <body>
-<p class="back"><a href="support-en.html">← Talkie support</a></p>
-<h1>Turn on Claude</h1>
-<div class="date">Talkie 5.0 guide, December 2026</div>
+<p class="back"><a href="support-en.html">← Help</a></p>
+<h1>Turn on suggested replies by Claude</h1>
+<div class="date">Talkie 5.1 guide, December 2026</div>
 
-<p>By default, the three replies Talkie suggests come from Apple Intelligence, on the iPhone, and nothing is sent. You can ask Claude, Anthropic's model, for them instead. Its replies often sound more natural and closer to the way you talk.</p>
+<p>By default, the three replies Talkie suggests come from Apple Intelligence on the iPhone and nothing is sent. You can ask Claude, Anthropic's model, for them instead. Its replies often sound more natural and closer to the way you talk.</p>
 <p>It's optional and off by default. With Claude, your latest exchanges go to Anthropic: read <a href="#sent">what is sent</a> before turning it on.</p>
 
 <h2>1. Create a Claude Console account</h2>
@@ -118,7 +118,7 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0
   <li>Read the consent screen and accept if you agree.</li>
   <li>Paste the key into <strong>Anthropic API key</strong>, then tap <strong>Done</strong>. It is kept in the iPhone keychain.</li>
 </ol>
-<p>The next replies are requested from Claude. If Claude doesn't answer within four seconds, Talkie uses the iPhone's replies.</p>
+<p>The next replies are requested from Claude. If Claude doesn't answer within four seconds, Talkie uses Apple Intelligence replies when the iPhone has it. Without Apple Intelligence, Talkie waits up to ten seconds for Claude.</p>
 
 <h2 id="sent">What is sent to Anthropic</h2>
 <p>Each time replies are requested:</p>
@@ -128,11 +128,11 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0
   <li>the chosen tone;</li>
   <li>if "Use my profile and memory" is on: your name, profile, memory, style summary and instructions.</li>
 </ul>
-<p>To keep the learned memory and your style summary up to date, Claude also receives your recent exchanges and the replies you picked, from time to time.</p>
+<p>To keep the learned memory and your style summary up to date, Claude also receives your recent exchanges and the replies you picked from time to time.</p>
 <p>Never sent: audio, voiceprints, prepared texts, your ElevenLabs key. This data goes through your Anthropic account and is handled under <a href="https://www.anthropic.com/legal/privacy" target="_blank" rel="noopener">Anthropic's privacy policy</a>. See also <a href="privacy-en.html">Talkie's privacy policy</a>.</p>
 
 <h2>What it costs</h2>
-<p>Talkie uses Claude Haiku 5.5, Anthropic's cheapest model. In December 2026 it costs $0.10 per million tokens sent and $0.50 per million tokens received. One request for replies is a few hundred tokens, about a hundredth of a cent. With $5 of credit you can request tens of thousands of sets of replies. These are orders of magnitude: your real usage shows in the Console.</p>
+<p>Talkie uses Claude Haiku 5.5, Anthropic's cheapest model. In December 2026 it costs $0.10 per million tokens sent and $0.50 per million tokens received. One request for replies is a few hundred tokens, about a hundredth of a cent. With $5 of credit you can request several thousand to tens of thousands of sets of replies. These are orders of magnitude: your real usage shows in the Console.</p>
 
 <h2>Troubleshooting</h2>
 <h3>Replies don't change, or nothing seems to come from Claude</h3>
@@ -141,14 +141,14 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0
   <li>that the key is complete and starts with <code>sk-ant-</code>;</li>
   <li>that you have credit left, on the Console's Billing page;</li>
   <li>that the key wasn't deleted and hasn't expired;</li>
-  <li>that the iPhone has network.</li>
+  <li>that the iPhone is online.</li>
 </ul>
 <h3>The key starts with <code>sk_</code></h3>
 <p>That's an ElevenLabs key, not an Anthropic key. It belongs in Settings ▸ Voice ▸ My cloned voice.</p>
-<h3>Stopping</h3>
+<h3>Turning it off</h3>
 <p>Turn off Claude in Settings ▸ Suggested replies: Talkie goes back to replies computed on the iPhone. You can also delete the key in the Console.</p>
 
 <h2>Need help?</h2>
-<p>Email <a href="mailto:samuelgracio@gmail.com">samuelgracio@gmail.com</a>.</p>
+<p>Email <a href="mailto:contact@speakwithtalkie.com">contact@speakwithtalkie.com</a>.</p>
 </body>
 </html>

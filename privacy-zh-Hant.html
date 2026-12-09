@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<!-- translated by Claude, native review pending -->
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Talkie — 隱私權政策</title>
+<style>
+html { color-scheme: light dark; background: var(--bg); }
+:root {
+  --bg: #f5f6fa;
+  --text: #1a1d2e;
+  --text-secondary: #6b7194;
+  --heading: #4f5fd4;
+  --link: #4a5ad4;
+  --link-hover: #3d4bb8;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1c1c1e;
+    --text: #f2f2f7;
+    --text-secondary: #aeaeb8;
+    --heading: #a8b4ff;
+    --link: #b4c0ff;
+    --link-hover: #d0d8ff;
+  }
+}
+:root.talkie-light {
+  --bg: #f5f6fa;
+  --text: #1a1d2e;
+  --text-secondary: #6b7194;
+  --heading: #4f5fd4;
+  --link: #4a5ad4;
+  --link-hover: #3d4bb8;
+}
+:root.talkie-dark {
+  --bg: #1c1c1e;
+  --text: #f2f2f7;
+  --text-secondary: #aeaeb8;
+  --heading: #a8b4ff;
+  --link: #b4c0ff;
+  --link-hover: #d0d8ff;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+}
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 24px 20px 40px;
+  min-height: 100%;
+  min-height: 100dvh;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  -webkit-text-size-adjust: 100%;
+}
+h1 { font-size: 24px; font-weight: 700; margin: 0 0 4px; color: var(--text); letter-spacing: -0.02em; }
+h2 { font-size: 18px; font-weight: 600; margin: 28px 0 10px; color: var(--heading); }
+h3 { font-size: 16px; font-weight: 600; margin: 22px 0 8px; color: var(--text); }
+.date { color: var(--text-secondary); font-size: 14px; margin-bottom: 24px; }
+p { margin: 0 0 12px; }
+ul { padding-left: 20px; margin: 0 0 12px; }
+li { margin-bottom: 8px; }
+a { color: var(--link); text-decoration: underline; text-underline-offset: 2px; }
+a:hover { color: var(--link-hover); }
+strong { color: var(--text); font-weight: 600; }
+</style>
+<script>
+(function(){
+  function sync(){
+    var dark = false;
+    try { dark = window.matchMedia("(prefers-color-scheme: dark)").matches; } catch (e) {}
+    document.documentElement.classList.remove("talkie-light","talkie-dark");
+    document.documentElement.classList.add(dark ? "talkie-dark" : "talkie-light");
+  }
+  sync();
+  try {
+    window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", sync);
+  } catch (e) {}
+})();
+</script>
+</head>
+<body>
+<h1>隱私權政策</h1>
+<div class="date">最後更新：2026 年 12 月 9 日（Talkie 5.1）</div>
+
+<p>Talkie 幫助無法說話或說話有困難的人（漸凍症、失語症、中風後或喉切除後…）參與對話。Talkie 是溝通輔助工具，不是醫療器材。這個 App 沒有帳號、沒有伺服器、沒有廣告，也沒有分析工具。App 不會把你的任何資料傳給發行者。所有處理都在你的 iPhone 上進行，除非你自己用你的帳號開啟兩項選用服務之一：ElevenLabs 或 Anthropic 的 Claude。</p>
+
+<h2>App 使用的資料</h2>
+<ul>
+  <li><strong>麥克風</strong>：音訊在 iPhone 上即時處理，用來轉錄對話並辨識是誰在說話。對話的音訊永遠不會被錄下或傳送。通話期間，Talkie 不會聆聽通話內容（iOS 不允許）：它只能加入你選擇說出的語句。</li>
+  <li><strong>轉錄內容</strong>：由 iOS 語音辨識在 iPhone 上產生。Talkie 保留最近 20 次對話往來，並刪除較舊的內容。</li>
+  <li><strong>說過的語句</strong>：每一類保留最近 60 句，讓你點一下就能再說一次。</li>
+  <li><strong>對話者</strong>：你為跟你說話的人設定的名字和關係。</li>
+  <li><strong>說話者的聲紋</strong>：為了知道是誰在說話，Talkie 會在 iPhone 上計算一串代表每位說話者聲音的數字。這不是錄音，但屬於生物特徵資料。聲紋永遠不會離開 iPhone，不會包含在 iPhone 的備份中，發行者也永遠無法取得。請讓你身邊的人知道 Talkie 會辨識他們的聲音。</li>
+  <li><strong>你的個人檔案、記憶和名字</strong>：你輸入的內容（興趣、親友、筆記）。如果開啟了建議回覆，Talkie 也會讀取你最近的對話往來，記下幾項有用的事實（「學到的記憶」），並根據你選擇的回覆整理出你的說話風格。這些由 iPhone 上的 Apple Intelligence 處理，或在你開啟 Claude 時由 Claude 處理。你可以在「設定」中查看、修改或刪除這些內容。</li>
+  <li><strong>你的文稿</strong>：你事先寫好、之後要朗讀的段落。</li>
+  <li><strong>你的聲音樣本</strong>：如果你要複製自己的聲音（「設定」▸「聲音」▸「我的複製聲音」），會在 Talkie 裡用麥克風錄製：樣本在複製前都留在 iPhone 上，開始複製時傳送給 ElevenLabs，聲音建立完成後就從 iPhone 刪除。</li>
+  <li><strong>複製聲音的音訊</strong>：已經用 ElevenLabs 說過的語句會保存在 iPhone 上（最多 80 MB），這樣再說一次時不需要重新發出請求。</li>
+  <li><strong>你的 ElevenLabs 和 Anthropic API 金鑰</strong>：存放在 iOS 鑰匙圈中，只在這部 iPhone 上。</li>
+</ul>
+<p>除了上面列出的限制之外，這些資料會一直留在 iPhone 上，直到你刪除為止。和所有 App 的資料一樣，這些資料會包含在你的 iPhone 備份中（iCloud 或電腦），但有三項例外：聲紋、API 金鑰和複製聲音的音訊。Talkie 無法存取這些備份。</p>
+<p>Talkie 不使用相機，也不收集任何關於你臉部的資料。</p>
+
+<h2>用途與接收者</h2>
+<ul>
+  <li><strong>目的</strong>：轉錄對話、建議合適的回覆並把回覆說出來。這些資料不會用於其他任何用途。</li>
+  <li><strong>法律依據</strong>：在 iPhone 上進行的處理，是為了提供你透過使用 App 所要求的服務（GDPR 第 6 條第 1 項 b 款）。iPhone 上的建議回覆要等你在 Apple Intelligence 畫面上同意後才會開始。ElevenLabs 和 Claude 則是依據你的同意，而且你是在傳送任何內容之前，在專門的畫面上表示同意（GDPR 第 6 條第 1 項 a 款及第 9 條第 2 項 a 款：你的訊息可能提到你的健康狀況）。你可以隨時在「設定」中關閉該服務，撤回同意。</li>
+<li><strong>接收者</strong>：ElevenLabs（<a href="https://elevenlabs.io/privacy">隱私權政策</a>）和 Anthropic（<a href="https://www.anthropic.com/legal/privacy">隱私權政策</a>），只在你開啟時才會接收，並依照它們的政策和你與它們之間的協議。請求是透過你自己的帳號發出。和所有網路連線一樣，這些服務，以及提供下載的 Hugging Face 和 Apple，會看到你 iPhone 的 IP 位址。除此之外，沒有任何人會收到任何資料。</li>
+<li><strong>歐盟以外</strong>：ElevenLabs、Anthropic 和 Hugging Face 位於美國。開啟這些服務，就表示你同意你傳送給它們的內容在美國處理；它們的政策說明了所採取的保護措施。</li>
+<li><strong>保存期限</strong>：在 iPhone 上，請參閱上面的限制。在 ElevenLabs 和 Anthropic，取決於它們的政策和你的帳號設定。</li>
+</ul>
+
+<h3>Apple Intelligence（預設，在 iPhone 上）</h3>
+<p>建議回覆由你 iPhone 上的 Apple Intelligence 產生。這個過程不會有任何資料離開 iPhone。</p>
+
+<h3>ElevenLabs, Inc.（選用，預設關閉）</h3>
+<p>由你自己用你的帳號和 API 金鑰開啟，並且要先經過同意畫面。複製聲音之前，你要確認這是你自己的聲音，或對方已經同意。每次 Talkie 用這個聲音說話時，都會把要說的文字傳送給 ElevenLabs，包括用這個聲音朗讀的文稿。複製聲音時，而且只在你開始複製時，Talkie 會傳送你的聲音樣本和你為這個聲音取的名字。建立好的聲音會留在你的 ElevenLabs 帳號中，你可以在那裡刪除。</p>
+
+<h3>Anthropic, PBC：Claude（選用，預設關閉）</h3>
+<p>如果你用你的 API 金鑰開啟「Claude」（「設定」▸「建議回覆」）並接受同意畫面，建議就會來自 Claude，而不是 iPhone 的模型。每次發出請求時，Talkie 會傳送給 Anthropic：對方說的最後一句話、最近 2 次對話往來（「多人對話」模式下為 5 次），連同你設定的名字和關係，以及你選擇的語氣。如果開啟了「使用我的個人檔案和記憶」，還會加上你的名字、個人檔案、記憶、風格摘要和指示。不論這項設定是否開啟，為了讓學到的記憶和風格摘要保持最新，Claude 也會收到你最近 10 次對話往來、目前學到的記憶，以及你最近選擇的 30 則回覆。如果 Claude 沒有回應，Talkie 會改用 iPhone 的模型。</p>
+
+<h3>模型下載</h3>
+<p>為了辨識是誰在說話，Talkie 會在你第一次開啟「多人對話」時，從 Hugging Face（huggingface.co）下載模型，只下載一次。同樣地，iOS 會從 Apple 下載所選語言的聽寫模型。這些下載不會傳送任何音訊、文字或識別碼。下載之後，模型可以離線運作。</p>
+
+<h2>App 不會做的事</h2>
+<ul>
+  <li>沒有 Talkie 伺服器、沒有分析工具、沒有遙測、沒有廣告。</li>
+  <li>不會跨 App 追蹤，不會建立廣告側寫，不會出售資料。</li>
+<li>Apple 會提供發行者匿名的下載數據；如果你在 iPhone「設定」中開啟了「與 App 開發者分享」，也會提供不含你內容的當機報告。</li>
+</ul>
+
+<h2>你的選擇與權利</h2>
+<p>你可以隨時在 iPhone 的「設定」App 中，到「App」▸「Talkie」撤回麥克風或語音辨識的取用權限，也可以在 Talkie 的設定中關閉 ElevenLabs 或 Claude。沒有這些功能，Talkie 仍然可以使用：回覆來自 iPhone，聲音則是 iPhone 的聲音。</p>
+<ul>
+  <li>「設定」▸「匯出我的資料」會建立一個未加密的檔案（記錄、個人檔案、記憶、對話者、語句、文稿，不含 API 金鑰），由你存放在任何你想要的地方。Talkie 不會把它傳送到任何地方。</li>
+  <li>「設定」▸「刪除成員及其聲音」會移除對話者和他們的聲紋。</li>
+  <li>「設定」▸「重置 App」會立即並永久刪除記錄、個人檔案、記憶、對話者、聲紋、文稿、聲音樣本、複製聲音的音訊、暫存檔案和兩組 API 金鑰。刪除 App 也會從 iPhone 清除它的資料，但兩組 API 金鑰除外，iOS 可能會把它們保留在鑰匙圈中：請先使用「重置 App」把它們清除。</li>
+</ul>
+<p>GDPR（歐盟《一般資料保護規則》）賦予你以下權利：查閱你的資料、要求更正或刪除、限制或反對資料的使用，以及取得資料副本。發行者不會從 App 收到任何資料，所以除了你寄來的電子郵件（見下文）之外，沒有任何資料需要他提供、更正或刪除。對於你傳送給 ElevenLabs 或 Anthropic 的內容，請透過你的帳號聯絡它們。你也可以向你所在地的資料保護主管機關提出申訴（在法國是 CNIL：<a href="https://www.cnil.fr">cnil.fr</a>）。</p>
+<p>有一項例外：如果你寄電子郵件給發行者，或使用「回報」，郵件會從你的「郵件」App 寄出，內容就是你在郵件中看到的內容（使用「回報」時，包括被回報的建議和最後聽到的那句話）。發行者會保存郵件到回覆所需的時間為止，最長一年，你也可以要求刪除。</p>
+
+<h2>兒童</h2>
+<p>Talkie 不會詢問年齡或身分，也不會收集任何人的資料，包括兒童。ElevenLabs 和 Anthropic 對開立帳號有各自的年齡規定。</p>
+
+<h2>本政策的變更</h2>
+<p>如果本政策有所變更，頁面頂端的日期也會跟著變更。</p>
+
+<h2>聯絡方式</h2>
+<p>Talkie 由 Samuel Leonardo Gracio 在法國發行。發行者無法取得 App 的任何資料；他是你寄給他的電子郵件的控管者。這些電子郵件和透過聯絡表單傳送的訊息會進入 Gmail 信箱，因此由位於美國的 Google 保存。ElevenLabs 和 Anthropic 是你用你的帳號傳送給它們的內容的控管者。如有任何問題或要行使你的權利：<a href="mailto:contact@speakwithtalkie.com">contact@speakwithtalkie.com</a>。</p>
+</body>
+</html>
